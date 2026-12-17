@@ -14,41 +14,109 @@
   <div id="homai-banner-slot" data-slot="homai-header"></div>
 
   <header class="site-header" id="site-header">
-    <div class="header-inner">
-      <div class="brand">
-        <div class="element-tile" title="晧脈元素庫 · 元素 Cl（氯），第 17 號">
-          <span class="el-num">17</span>
-          <span class="el-sym">Cl</span>
-          <span class="el-name">Chlorine</span>
+    <div class="hao-banner-grid">
+      <!-- 左側雙層 Banner -->
+      <div class="hao-banner-left">
+        <div class="hao-layer-top">
+          <div class="brand">
+            <div class="element-tile" title="晧脈元素庫 · 元素 Cl（氯），第 17 號">
+              <span class="el-num">17</span>
+              <span class="el-sym">Cl</span>
+              <span class="el-name">Chlorine</span>
+            </div>
+            <div class="brand-text">
+              <h1 class="brand-title">溫室氣體盤查代碼速查器</h1>
+              <p class="brand-sub">環境部《代碼檔 V2》· 附表七↔八聯動配對 · 零後端、零留存、逐列溯源</p>
+            </div>
+          </div>
+
+          <div class="nav-controls">
+            <nav class="tab-group" aria-label="主分頁切換">
+              <button class="tab-btn active" data-tab="workbench" id="tab-btn-workbench" type="button">
+                設備 ↔ 物料配對
+                <span class="tab-badge">358↔6,222</span>
+              </button>
+              <button class="tab-btn" data-tab="ref" id="tab-btn-ref" type="button">
+                行業與郵遞區號
+                <span class="tab-badge tab-badge-muted">輔助</span>
+              </button>
+              <button class="tab-btn" data-tab="guide" id="tab-btn-guide" type="button">
+                指南與來源依據
+              </button>
+            </nav>
+            <div class="header-actions">
+              <button type="button" class="icon-btn" id="help-toggle-btn" title="開啟 3 步驟使用教學">❓ 怎麼用</button>
+              <button type="button" class="tray-toggle-btn" id="tray-toggle-btn" title="開啟已配對清單">
+                📋 配對 <span class="tray-count" id="tray-count">0</span>
+              </button>
+              <button class="icon-btn" id="theme-toggle" type="button" title="切換深色／淺色模式">🌙</button>
+            </div>
+          </div>
         </div>
-        <div class="brand-text">
-          <h1 class="brand-title">溫室氣體盤查代碼速查器</h1>
-          <p class="brand-sub">環境部代碼檔 V2 · 附表七↔八聯動配對 · 零留存</p>
+
+        <div class="hao-layer-bottom">
+          <div class="hao-metrics-strip">
+            <span class="hao-metric-pill">收錄總計 <strong>7,473</strong> 筆</span>
+            <span class="hao-metric-pill">設備 <strong>358</strong></span>
+            <span class="hao-metric-pill">原燃物料 <strong>6,222</strong></span>
+            <span class="hao-metric-pill">行業 <strong>522</strong></span>
+            <span class="hao-metric-pill">郵遞區號 <strong>371</strong></span>
+            <span class="hao-metric-pill">V2 新增 <strong>20</strong></span>
+            <span class="hao-metric-pill">附表十 GWP <strong>297</strong>（對照 129）</span>
+          </div>
+          <hao-element-badge symbol="Cl" theme="auto" compact="false"></hao-element-badge>
         </div>
       </div>
 
-      <nav class="tab-group" aria-label="主分頁切換">
-        <button class="tab-btn active" data-tab="workbench" id="tab-btn-workbench" type="button">
-          設備 ↔ 物料配對
-          <span class="tab-badge">358↔6,222</span>
-        </button>
-        <button class="tab-btn" data-tab="ref" id="tab-btn-ref" type="button">
-          行業與郵遞區號
-          <span class="tab-badge tab-badge-muted">輔助</span>
-        </button>
-        <button class="tab-btn" data-tab="guide" id="tab-btn-guide" type="button">
-          指南與來源依據
-        </button>
-      </nav>
+      <!-- 右側流光動畫圖譜卡片（對標 晧脈元素庫 PULSE ATLAS） -->
+      <a class="atlas-card" href="#guide" id="atlas-card-link" title="前往指南與全檔 11 張附表說明">
+        <div class="atlas-head">
+          <span><span class="atlas-live-dot"></span>MOENV · CODE ATLAS V2</span>
+          <span class="atlas-live-pill">LIVE</span>
+        </div>
+        <svg class="atlas-svg" viewBox="0 0 280 50" aria-hidden="true">
+          <defs>
+            <filter id="glow-gold" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="2.2" result="blur" />
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <!-- 弧線流光軌道 -->
+          <path class="atlas-arc" stroke="#34d399" d="M 32 27 Q 76 5 118 27 T 192 27 T 248 27" />
+          <path class="atlas-arc-gold" d="M 32 27 Q 76 47 118 27 T 248 27" />
+          <!-- 移動光點 -->
+          <circle r="2.6" fill="#6ee7b7" filter="url(#glow-gold)">
+            <animateMotion dur="4.2s" repeatCount="indefinite" path="M 32 27 Q 76 5 118 27 T 192 27 T 248 27" />
+          </circle>
+          <circle r="2.8" fill="#ffd740" filter="url(#glow-gold)">
+            <animateMotion dur="3.4s" repeatCount="indefinite" path="M 32 27 Q 76 47 118 27 T 248 27" />
+          </circle>
+          <!-- 4 大核心附表節點（附七↔附八金色雙核心） -->
+          <g font-family="Consolas, monospace" font-size="7.2" font-weight="700" text-anchor="middle">
+            <circle cx="32" cy="27" r="12.5" fill="#1c1910" stroke="#ffd740" stroke-width="1.8" filter="url(#glow-gold)" />
+            <text x="32" y="25.5" fill="#fde68a">附七</text>
+            <text x="32" y="33.5" fill="#ffd740" font-size="6">358</text>
 
-      <div class="header-actions">
-        <button type="button" class="icon-btn" id="help-toggle-btn" title="開啟 3 步驟使用教學">❓ 怎麼用</button>
-        <button type="button" class="tray-toggle-btn" id="tray-toggle-btn" title="開啟已配對清單">
-          📋 配對清單 <span class="tray-count" id="tray-count">0</span>
-        </button>
-        <hao-element-badge symbol="Cl" theme="auto" compact="false"></hao-element-badge>
-        <button class="icon-btn" id="theme-toggle" type="button" title="切換深色／淺色模式">🌙</button>
-      </div>
+            <text x="75" y="29.5" fill="#ffd740" font-size="9" opacity="0.9">↔</text>
+
+            <circle cx="118" cy="27" r="13.5" fill="#0f2922" stroke="#ffd740" stroke-width="1.8" filter="url(#glow-gold)" />
+            <text x="118" y="25.5" fill="#fde68a">附八</text>
+            <text x="118" y="33.5" fill="#ffd740" font-size="5.8">6222</text>
+
+            <circle cx="190" cy="27" r="11" fill="#071412" stroke="#34d399" stroke-width="1.3" class="atlas-node-ring" />
+            <text x="190" y="25.8" fill="#a7f3d0" font-size="6.8">附四</text>
+            <text x="190" y="33" fill="#6ee7b7" font-size="5.8">522</text>
+
+            <circle cx="248" cy="27" r="11" fill="#071412" stroke="#34d399" stroke-width="1.3" class="atlas-node-ring" />
+            <text x="248" y="25.8" fill="#a7f3d0" font-size="6.8">附五</text>
+            <text x="248" y="33" fill="#6ee7b7" font-size="5.8">371</text>
+          </g>
+        </svg>
+        <div class="atlas-foot">
+          <span>附七↔八雙向聯動 · 流光索引</span>
+          <span class="atlas-arrow">→</span>
+        </div>
+      </a>
     </div>
   </header>
 

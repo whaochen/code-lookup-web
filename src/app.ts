@@ -900,9 +900,19 @@ function bindEvents(): void {
   $("tab-btn-workbench").addEventListener("click", () => setTab("workbench"));
   $("tab-btn-ref").addEventListener("click", () => setTab("ref"));
   $("tab-btn-guide").addEventListener("click", () => setTab("guide"));
+  const atlasLink = document.getElementById("atlas-card-link");
+  if (atlasLink) {
+    atlasLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      setTab("guide");
+    });
+  }
   window.addEventListener("popstate", () => setTab(resolveInitialTab(), false));
   window.addEventListener("hashchange", () => setTab(resolveInitialTab(), false));
   window.addEventListener("resize", updateHeaderHeight);
+  if (typeof ResizeObserver !== "undefined") {
+    new ResizeObserver(updateHeaderHeight).observe($("site-header"));
+  }
 
   // 全局搜尋
   const gInput = $("global-search") as HTMLInputElement;
