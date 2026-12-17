@@ -128,6 +128,7 @@ function syncTheme(theme: "light" | "dark"): void {
 }
 
 function initTheme(): void {
+  const urlTheme = new URLSearchParams(window.location.search).get("theme");
   let saved: string | null = null;
   try {
     saved = localStorage.getItem("code-lookup-theme");
@@ -135,7 +136,15 @@ function initTheme(): void {
     saved = null;
   }
   const prefersDark = window.matchMedia?.("(prefers-color-scheme: dark)").matches ?? false;
-  syncTheme(saved === "dark" || (!saved && prefersDark) ? "dark" : "light");
+  const resolved: "light" | "dark" =
+    urlTheme === "dark" || urlTheme === "light"
+      ? urlTheme
+      : saved === "dark" || saved === "light"
+        ? saved
+        : prefersDark
+          ? "dark"
+          : "light";
+  syncTheme(resolved);
   $("theme-toggle").addEventListener("click", () => {
     syncTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
   });
