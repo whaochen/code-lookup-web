@@ -1,0 +1,12 @@
+# 相依套件與建置產物（由 Cloudflare Pages 自動 npm install && npm run build 產出）
+node_modules/
+dist/
+
+# 原始官方 ODS 檔（保留於本機供重現驗證，不推入靜態部署）
+refs/
+
+# Python 與系統暫存
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

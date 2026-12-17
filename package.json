@@ -1,0 +1,17 @@
+{
+  "name": "moenv-ghg-code-lookup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "環境部溫室氣體盤查代碼速查器 — 獨立靜態 Web 工具箱（零後端、零留存、嚴格溯源）",
+  "type": "module",
+  "scripts": {
+    "extract": "python scripts/extract_codes.py",
+    "verify": "python scripts/verify_codes.py",
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "preview": "python -m http.server 4173 --directory dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}

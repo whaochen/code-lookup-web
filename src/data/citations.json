@@ -1,0 +1,41 @@
+[
+  {
+    "citation_id": "C-MOENV-CODES-V2",
+    "title": "溫室氣體盤查作業相關代碼檔V2",
+    "publisher": "環境部氣候變遷署",
+    "version_date": "V2（檔內未載明單獨發布日期，以版本號 V2 識別）",
+    "locator": "工作表「表單說明」R1–R4（V2 新增 20 筆 GG 類物質）；工作表「代碼表」R1–R6223（橫向並列附表一至附表十一：附表四 P–Q 522 筆、附表五 T–V 371 筆、附表七 AE–AF 358 筆、附表八 AJ–AK 6,222 筆、附表十 AQ–AT 297 筆）",
+    "official_url": "https://ghgregistry.moenv.gov.tw/epa_ghg/Downloads/FileDownloads.aspx?Type_ID=6",
+    "local_file": "refs/溫室氣體盤查作業相關代碼檔V2.ods",
+    "sha256": "6799ac6cc9a0a4c5e8b51202289d271a5c0ead0181fac7cb61ec99f3e46c320b",
+    "verification_status": "verified",
+    "role": "primary",
+    "notes": "本工具箱所有代碼、官方名稱、附表筆數、V2 修正清單與附表十 GWP 交叉參考均 100% 程式化萃取自此原始 ODS 檔案，未做任何人工改名或補寫。"
+  },
+  {
+    "citation_id": "C-MOENV-113",
+    "title": "113年2月5日公告溫室氣體排放係數（環部授氣字第1139101231號）",
+    "publisher": "環境部",
+    "version_date": "2024-02-05",
+    "locator": "工作表「附表四」溫暖化潛勢（GWP）及相關係數附表",
+    "official_url": "https://ghgregistry.moenv.gov.tw/epa_ghg/Downloads/FileDownloads.aspx?Type_ID=6",
+    "local_file": "refs/113年2月5日公告溫室氣體排放係數.ods",
+    "sha256": "085fe962e158078e5b3383568b4eeeda0466373ae2d0f62f7870efa0a0dcd0b0",
+    "verification_status": "verified",
+    "role": "cross_reference",
+    "notes": "選配交叉參考來源；依溫室氣體排放量盤查登錄及查驗管理辦法第 4 條第 2 項第 1 款公告。附表十中之 AR5 GWP 值係對應該公告及 IPCC AR5 Table 8.A.1，本工具箱不將此檔文字混入代碼檔原文。"
+  },
+  {
+    "citation_id": "C-MOENV-PLATFORM",
+    "title": "環境部事業溫室氣體排放量資訊平台",
+    "publisher": "環境部氣候變遷署",
+    "version_date": "現行官方入口",
+    "locator": "官方首頁及表單下載專區（Type_ID=6 排放係數與代碼檔）",
+    "official_url": "https://ghgregistry.moenv.gov.tw/epa_ghg/",
+    "local_file": null,
+    "sha256": null,
+    "verification_status": "verified",
+    "role": "portal",
+    "notes": "事業溫室氣體盤查登錄及查驗作業之官方入口與最新代碼檔發布平台。"
+  }
+]

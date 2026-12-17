@@ -1,0 +1,248 @@
+{
+  "meta": {
+    "is_official": false,
+    "schema_version": "1.0",
+    "link_type": "workflow_hint",
+    "disclaimer": "本檔案之設備（附表七）與原(燃)物料（附表八）對應關係為「盤查配對建議（非官方強制綁定）」，僅依實務盤查情境協助快速縮小候選範圍；環境部《溫室氣體盤查作業相關代碼檔V2》原始檔並未定義兩表之外鍵關聯。實際填報與查驗請一律依現場設備銘牌、實際使用燃料／冷媒與官方作業指引為準。",
+    "related_citation_id": "C-MOENV-CODES-V2"
+  },
+  "equipment_groups": [
+    { "id": "all", "label": "全部設備", "short": "全部" },
+    { "id": "cooling", "label": "冷凍空調／冷媒", "short": "冷凍空調" },
+    { "id": "vehicle_mobile", "label": "車輛／移動源", "short": "車輛移動源" },
+    { "id": "engine_gen", "label": "發電機／引擎", "short": "發電引擎" },
+    { "id": "boiler_furnace", "label": "鍋爐／爐具／燃氣", "short": "鍋爐爐具" },
+    { "id": "power_gis", "label": "電力／GIS／綠能", "short": "電力GIS" },
+    { "id": "fire", "label": "消防／滅火", "short": "消防滅火" },
+    { "id": "septic_bio", "label": "化糞池／厭氧", "short": "化糞池" },
+    { "id": "welding_gas", "label": "焊接／切割／鋼瓶", "short": "焊接鋼瓶" },
+    { "id": "other_process", "label": "其他製程設備", "short": "其他製程" }
+  ],
+  "material_pools": {
+    "refrigerants_core": {
+      "label": "常見冷媒（HFCs / HFOs / 混合冷媒）",
+      "codes": [
+        "GG1839", "GG1835", "GG1814", "GG1816", "GG1819",
+        "GG1878", "GG1811", "GG18N2", "GG1837", "GG1833",
+        "GG1831", "GG1840", "GG1824", "GG1829"
+      ]
+    },
+    "refrigerants_all_gwp_fluorinated": {
+      "label": "其餘附表十含氟氣體／冷媒（HFC / HFO / PFC）",
+      "codes": [],
+      "include_app8_gwp_fluorinated": true
+    },
+    "fuel_diesel_only": {
+      "label": "柴油（首選）",
+      "codes": ["170006", "170007"]
+    },
+    "fuel_gasoline_only": {
+      "label": "汽油類（首選）",
+      "codes": ["170001", "170031", "170032", "170033", "170040", "170030", "170099"]
+    },
+    "fuel_liquid_road": {
+      "label": "車用燃料（汽油／柴油／生質柴油）",
+      "codes": ["170001", "170006", "170031", "170032", "170033", "170007", "170040", "170030", "350008"]
+    },
+    "fuel_liquid_stationary": {
+      "label": "固定源液體燃料（柴油／燃料油／重油／煤油）",
+      "codes": ["170006", "170008", "170018", "170019", "170005", "050001", "170038", "170007", "170001"]
+    },
+    "fuel_gas": {
+      "label": "氣體燃料（天然氣／LNG／LPG／煤氣／沼氣）",
+      "codes": ["050002", "050004", "350008", "350007", "180486", "350016", "350013", "350014", "350015", "350017", "350018"]
+    },
+    "fuel_solid": {
+      "label": "固體燃料（煤炭／焦炭／SRF／生質）",
+      "codes": ["070005", "070003", "070004", "070002", "170028", "170029", "170044", "140017", "GG3510"]
+    },
+    "fuel_aviation": {
+      "label": "航空燃料",
+      "codes": ["170004", "170002"]
+    },
+    "fuel_marine": {
+      "label": "船舶／漁船燃料",
+      "codes": ["170034", "170006", "170008", "170018", "170019"]
+    },
+    "electricity": {
+      "label": "電力／再生能源／外購熱能",
+      "codes": ["GG3500", "350099", "GG3502", "GG3505", "350006", "350005", "350009", "350010", "350011"]
+    },
+    "electricity_core": {
+      "label": "外購電力／綠電",
+      "codes": ["GG3500", "350099", "GG3502", "GG3505"]
+    },
+    "gis_gas": {
+      "label": "絕緣氣體（SF6）",
+      "codes": ["180122"]
+    },
+    "fire_agents": {
+      "label": "滅火氣體與藥劑",
+      "codes": ["180014", "GG1829", "GG1826", "GG1840", "180004", "180008", "190174", "190278"]
+    },
+    "welding_gases": {
+      "label": "焊接／切割氣體",
+      "codes": ["180191", "180014", "180008", "180001", "180004"]
+    },
+    "biogas_ref": {
+      "label": "沼氣／逸散參考氣體",
+      "codes": ["180486", "180177", "GG1802", "180014"]
+    }
+  },
+  "rules": [
+    {
+      "id": "rule-cooling-exact",
+      "group": "cooling",
+      "exact_codes": ["1192", "4010", "4091", "4092", "4093", "4095", "4096", "4097", "4099", "B201", "B202", "B203", "B205"],
+      "name_keywords": ["冷氣", "空調", "冰水", "冷凍", "冷藏", "除濕", "飲水機", "熱泵", "冷媒", "冷卻"],
+      "primary_pools": ["refrigerants_core"],
+      "secondary_pools": ["refrigerants_all_gwp_fluorinated", "electricity_core"],
+      "reason": "冷凍空調／冷卻設備主要可能逸散冷媒（並多伴隨耗電）；通用碼 190239（冷媒）已停用，請依銘牌選用實際冷媒代碼。"
+    },
+    {
+      "id": "rule-transport-reefer",
+      "group": "cooling",
+      "extra_groups": ["vehicle_mobile"],
+      "exact_codes": ["4094"],
+      "name_keywords": [],
+      "primary_pools": ["refrigerants_core"],
+      "secondary_pools": ["refrigerants_all_gwp_fluorinated", "fuel_liquid_road"],
+      "reason": "運輸用冷凍冷藏裝備主要逸散冷媒；若含獨立冷凍機組引擎亦可能消耗柴油。"
+    },
+    {
+      "id": "rule-vehicle-motor",
+      "group": "vehicle_mobile",
+      "exact_codes": ["9799", "B100", "B101", "B102", "B103", "B104", "B105", "B106", "B107", "B108", "B109", "B110", "B111", "B112", "B113", "B117", "B118", "B199", "B207"],
+      "name_keywords": ["客車", "貨車", "機車", "堆高機", "曳引車", "特種車", "運輸作業車輛", "除草機"],
+      "primary_pools": ["fuel_liquid_road"],
+      "secondary_pools": ["electricity_core", "refrigerants_core"],
+      "reason": "公務車／堆高機／移動源主要消耗汽油、柴油或 LPG（電動車請看電力；車用冷媒逸散可搭 B205 或冷媒池）。"
+    },
+    {
+      "id": "rule-rail",
+      "group": "vehicle_mobile",
+      "exact_codes": ["B114", "B115", "B116"],
+      "name_keywords": ["鐵路", "捷運"],
+      "primary_pools": ["electricity_core", "fuel_diesel_only"],
+      "secondary_pools": ["refrigerants_core"],
+      "reason": "軌道車輛依動力型式可能使用外購電力或柴油。"
+    },
+    {
+      "id": "rule-engine-diesel",
+      "group": "engine_gen",
+      "exact_codes": ["0201"],
+      "name_keywords": [],
+      "primary_pools": ["fuel_diesel_only"],
+      "secondary_pools": ["fuel_liquid_stationary"],
+      "reason": "柴油引擎主要消耗柴油或生質柴油。"
+    },
+    {
+      "id": "rule-engine-gasoline",
+      "group": "engine_gen",
+      "exact_codes": ["0200"],
+      "name_keywords": [],
+      "primary_pools": ["fuel_gasoline_only"],
+      "secondary_pools": ["fuel_liquid_stationary"],
+      "reason": "汽油引擎主要消耗汽油類燃料。"
+    },
+    {
+      "id": "rule-generator",
+      "group": "engine_gen",
+      "exact_codes": ["0298", "0299"],
+      "name_keywords": ["發電機", "發電引擎"],
+      "primary_pools": ["fuel_liquid_stationary"],
+      "secondary_pools": ["fuel_gas"],
+      "reason": "緊急發電機或發電引擎最常見為柴油，其次為重油、汽油或天然氣／沼氣。"
+    },
+    {
+      "id": "rule-gas-turbine",
+      "group": "engine_gen",
+      "exact_codes": ["0100", "0101", "0102", "0103", "0199"],
+      "name_keywords": ["氣渦輪機"],
+      "primary_pools": ["fuel_gas"],
+      "secondary_pools": ["fuel_liquid_stationary"],
+      "reason": "氣渦輪機常見以天然氣等氣體燃料為主，部分機組可雙燃料使用輕柴油。"
+    },
+    {
+      "id": "rule-boiler-coal",
+      "group": "boiler_furnace",
+      "exact_codes": ["0000", "0001", "0002", "0003", "0004", "0005", "0006", "0007"],
+      "name_keywords": ["粉煤", "流體床鍋爐", "移動床鍋爐", "振動床鍋爐", "散佈式鍋爐", "旋風式鍋爐"],
+      "primary_pools": ["fuel_solid"],
+      "secondary_pools": ["fuel_liquid_stationary", "fuel_gas"],
+      "reason": "燃煤／固體燃料鍋爐主要消耗煤炭、SRF 或生質固體燃料（點火可能輔以輕油或燃氣）。"
+    },
+    {
+      "id": "rule-boiler-oil",
+      "group": "boiler_furnace",
+      "exact_codes": ["0010"],
+      "name_keywords": ["燃油鍋爐"],
+      "primary_pools": ["fuel_liquid_stationary"],
+      "secondary_pools": ["fuel_gas"],
+      "reason": "燃油鍋爐主要消耗燃料油、重油或柴油。"
+    },
+    {
+      "id": "rule-boiler-gas",
+      "group": "boiler_furnace",
+      "exact_codes": ["0020", "B001", "B002"],
+      "name_keywords": ["燃氣鍋爐", "燃氣台爐", "燃氣熱水器"],
+      "primary_pools": ["fuel_gas"],
+      "secondary_pools": [],
+      "reason": "燃氣鍋爐、燃氣台爐與熱水器主要消耗天然氣（NG）或液化石油氣（LPG）。"
+    },
+    {
+      "id": "rule-boiler-general",
+      "group": "boiler_furnace",
+      "exact_codes": ["0099"],
+      "name_keywords": ["鍋爐", "窯", "爐", "燃燒", "焚化", "加熱", "烘乾", "乾燥", "熔煉", "退火", "熱媒"],
+      "primary_pools": ["fuel_gas", "fuel_liquid_stationary"],
+      "secondary_pools": ["fuel_solid", "electricity_core"],
+      "reason": "通用鍋爐／窯爐／加熱設備依實際設計可能使用燃氣、燃油、固體燃料或電力。"
+    },
+    {
+      "id": "rule-gis",
+      "group": "power_gis",
+      "exact_codes": ["B206"],
+      "name_keywords": ["氣體絕緣開關"],
+      "primary_pools": ["gis_gas"],
+      "secondary_pools": ["refrigerants_all_gwp_fluorinated"],
+      "reason": "氣體絕緣開關（GIS）主要填充六氟化硫（SF6，180122）；新型替代氣體可查附表十含氟氣體。"
+    },
+    {
+      "id": "rule-power-elec",
+      "group": "power_gis",
+      "exact_codes": ["B301", "B302", "B303"],
+      "name_keywords": ["外購電力設備", "太陽能發電", "風力發電"],
+      "primary_pools": ["electricity"],
+      "secondary_pools": [],
+      "reason": "用電與再生能源發電設備對應外購台電電力（GG3500）、其他電力（350099）或再生能源／REC 代碼。"
+    },
+    {
+      "id": "rule-fire",
+      "group": "fire",
+      "exact_codes": ["9798"],
+      "name_keywords": ["消防", "滅火"],
+      "primary_pools": ["fire_agents"],
+      "secondary_pools": [],
+      "reason": "消防設施／滅火器可能涉及 CO2、HFC-227ea（FM-200）、HFC-236fa、氮氣或乾粉等滅火藥劑。"
+    },
+    {
+      "id": "rule-septic-bio",
+      "group": "septic_bio",
+      "exact_codes": ["9795", "8397", "8398", "9800"],
+      "name_keywords": ["化糞池", "厭氧", "掩埋"],
+      "primary_pools": [],
+      "secondary_pools": ["biogas_ref"],
+      "reason": "化糞池與厭氧設施實務上多依人時／BOD 等活動數據估算甲烷逸散，附表八無對應投入燃料；右側僅列出參考氣體。"
+    },
+    {
+      "id": "rule-welding-gas",
+      "group": "welding_gas",
+      "exact_codes": ["9000", "6099", "9034", "B204"],
+      "name_keywords": ["焊", "切割", "氣體鋼瓶"],
+      "primary_pools": ["welding_gases"],
+      "secondary_pools": ["fuel_gas", "refrigerants_all_gwp_fluorinated"],
+      "reason": "焊接／切割／氣體鋼瓶常見使用乙炔、CO2、氬氣、氧氣或氮氣（特殊氣體請直接搜尋附表八）。"
+    }
+  ]
+}

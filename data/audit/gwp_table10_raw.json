@@ -1,0 +1,2675 @@
+[
+  {
+    "code": "180014",
+    "name": "二氧化碳, CO2",
+    "gwp": "1",
+    "note": null,
+    "source_row": 2,
+    "col_locator": "AQ2:AT2",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "180122",
+    "name": "六氟化硫（Sulphur hexafluoride）, SF6",
+    "gwp": "23500",
+    "note": null,
+    "source_row": 3,
+    "col_locator": "AQ3:AT3",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "180123",
+    "name": "三氟化氮（Nitrogen trifluoride）, NF3",
+    "gwp": "16100",
+    "note": null,
+    "source_row": 4,
+    "col_locator": "AQ4:AT4",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "180176",
+    "name": "甲烷(石化), CH4",
+    "gwp": "30",
+    "note": null,
+    "source_row": 5,
+    "col_locator": "AQ5:AT5",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "180177",
+    "name": "甲烷(非石化), CH4",
+    "gwp": "28",
+    "note": null,
+    "source_row": 6,
+    "col_locator": "AQ6:AT6",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "190239",
+    "name": "冷媒",
+    "gwp": "停用",
+    "note": "未能辨識冷媒種類故停用",
+    "source_row": 7,
+    "col_locator": "AQ7:AT7",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1802",
+    "name": "氧化亞氮",
+    "gwp": "265",
+    "note": null,
+    "source_row": 8,
+    "col_locator": "AQ8:AT8",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1803",
+    "name": "四氟化碳(PFC-14)，CF4",
+    "gwp": "6630",
+    "note": null,
+    "source_row": 9,
+    "col_locator": "AQ9:AT9",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1804",
+    "name": "六氟乙烷(PFC-116)，C2F6",
+    "gwp": "11100",
+    "note": null,
+    "source_row": 10,
+    "col_locator": "AQ10:AT10",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1805",
+    "name": "全氟己烷(PFC-51-14)，n-C6F14",
+    "gwp": "7910",
+    "note": null,
+    "source_row": 11,
+    "col_locator": "AQ11:AT11",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1806",
+    "name": "全氟戊烷(PFC-41-12)，n-C5F12",
+    "gwp": "8550",
+    "note": null,
+    "source_row": 12,
+    "col_locator": "AQ12:AT12",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1807",
+    "name": "全氟丁烷(PFC-31-10)，C4F10",
+    "gwp": "9200",
+    "note": null,
+    "source_row": 13,
+    "col_locator": "AQ13:AT13",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1808",
+    "name": "八氟環丁烷(PFC-318)，c-C4F8",
+    "gwp": "9540",
+    "note": null,
+    "source_row": 14,
+    "col_locator": "AQ14:AT14",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1809",
+    "name": "全氟丙烷(PFC-218)，C3F8",
+    "gwp": "8900",
+    "note": null,
+    "source_row": 15,
+    "col_locator": "AQ15:AT15",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1811",
+    "name": "R507，HFC-125/HFC-143a(50.0/50.0)",
+    "gwp": "3985",
+    "note": null,
+    "source_row": 16,
+    "col_locator": "AQ16:AT16",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1812",
+    "name": "R417a，HFC-125/HFC-134a/HC-600(46.6/50.0/3.4)",
+    "gwp": "2127.22",
+    "note": null,
+    "source_row": 17,
+    "col_locator": "AQ17:AT17",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1813",
+    "name": "R413a，PFC-218/HFC-134a/HC-600a(9.0/88.0/3.0)",
+    "gwp": "1945",
+    "note": null,
+    "source_row": 18,
+    "col_locator": "AQ18:AT18",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1814",
+    "name": "R410a，HFC-32/HFC-125(50.0/50.0)",
+    "gwp": "1923.5",
+    "note": null,
+    "source_row": 19,
+    "col_locator": "AQ19:AT19",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1815",
+    "name": "R408a，HFC-125/HFC-143a/HCFC-22(7.0/46.0/47.0)",
+    "gwp": "2429.9",
+    "note": null,
+    "source_row": 20,
+    "col_locator": "AQ20:AT20",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1816",
+    "name": "R407c，HFC-32/HFC-125/HFC-134a(23.0/25.0/52.0)",
+    "gwp": "1624.21",
+    "note": null,
+    "source_row": 21,
+    "col_locator": "AQ21:AT21",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1817",
+    "name": "R407b，HFC-32/HFC-125/HFC-134a(10.0/70.0/20.0)",
+    "gwp": "2546.7",
+    "note": null,
+    "source_row": 22,
+    "col_locator": "AQ22:AT22",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1818",
+    "name": "R407a，HFC-32/HFC-125/HFC-134a(20.0/40.0/40.0)",
+    "gwp": "1923.4",
+    "note": null,
+    "source_row": 23,
+    "col_locator": "AQ23:AT23",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1819",
+    "name": "R404a，HFC-125/HFC-143a/HFC-134a(44.0/52.0/4.0)",
+    "gwp": "3942.8",
+    "note": null,
+    "source_row": 24,
+    "col_locator": "AQ24:AT24",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1820",
+    "name": "R401b，HCFC-22/HFC-152a/HCFC-124(61.0/11.0/28.0)",
+    "gwp": "15.18",
+    "note": null,
+    "source_row": 25,
+    "col_locator": "AQ25:AT25",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1821",
+    "name": "R401a，HCFC-22/HFC-152a/HCFC-124(53.0/13.0/34.0)",
+    "gwp": "17.94",
+    "note": null,
+    "source_row": 26,
+    "col_locator": "AQ26:AT26",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1822",
+    "name": "1,1,1,2,2,3,4,5,5,5-十氟戊烷(HFC-43-10mee)，CF3CHFCHFCF2CF3",
+    "gwp": "1650",
+    "note": null,
+    "source_row": 27,
+    "col_locator": "AQ27:AT27",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1823",
+    "name": "1,1,1,3,3-五氟丁烷(HFC-365mfc)，CH3CF2CH2CF3",
+    "gwp": "804",
+    "note": null,
+    "source_row": 28,
+    "col_locator": "AQ28:AT28",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1824",
+    "name": "1,1,1,3,3-五氟丙烷(HFC-245fa)，CHF2CH2CF3",
+    "gwp": "858",
+    "note": null,
+    "source_row": 29,
+    "col_locator": "AQ29:AT29",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1825",
+    "name": "1,1,2,2,3-五氟丙烷(HFC-245ca)，CH2FCF2CHF2",
+    "gwp": "716",
+    "note": null,
+    "source_row": 30,
+    "col_locator": "AQ30:AT30",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1826",
+    "name": "1,1,1,3,3,3-六氟丙烷(HFC-236fa)，CF3CH2CF3",
+    "gwp": "8060",
+    "note": null,
+    "source_row": 31,
+    "col_locator": "AQ31:AT31",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1827",
+    "name": "1,1,1,2,3,3-六氟丙烷(HFC-236ea)，CHF2CHFCF3",
+    "gwp": "1330",
+    "note": null,
+    "source_row": 32,
+    "col_locator": "AQ32:AT32",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1828",
+    "name": "1,1,1,2,2,3-六氟丙烷(HFC-236cb)，CH2FCF2CF3",
+    "gwp": "1210",
+    "note": null,
+    "source_row": 33,
+    "col_locator": "AQ33:AT33",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1829",
+    "name": "1,1,1,2,3,3,3-七氟丙烷(HFC-227ea)，CF3CHFCF3",
+    "gwp": "3350",
+    "note": null,
+    "source_row": 34,
+    "col_locator": "AQ34:AT34",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1830",
+    "name": "一氟乙烷(HFC-161)，CH3CH2F",
+    "gwp": "4",
+    "note": null,
+    "source_row": 35,
+    "col_locator": "AQ35:AT35",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1831",
+    "name": "1,1-二氟乙烷(HFC-152a)，CH3CHF2",
+    "gwp": "138",
+    "note": null,
+    "source_row": 36,
+    "col_locator": "AQ36:AT36",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1832",
+    "name": "1,2-二氟乙烷(HFC-152)，CH2FCH2F",
+    "gwp": "16",
+    "note": null,
+    "source_row": 37,
+    "col_locator": "AQ37:AT37",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1833",
+    "name": "1,1,1-三氟乙烷(HFC-143a)，CH3CF3",
+    "gwp": "4800",
+    "note": null,
+    "source_row": 38,
+    "col_locator": "AQ38:AT38",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1834",
+    "name": "1,1,2-三氟乙烷(HFC-143)，CH2FCHF2",
+    "gwp": "328",
+    "note": null,
+    "source_row": 39,
+    "col_locator": "AQ39:AT39",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1835",
+    "name": "1,1,1,2-四氟乙烷(HFC-134a)，CH2FCF3",
+    "gwp": "1300",
+    "note": null,
+    "source_row": 40,
+    "col_locator": "AQ40:AT40",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1836",
+    "name": "1,1,2,2-四氟乙烷(HFC-134)，CHF2CHF2",
+    "gwp": "1120",
+    "note": null,
+    "source_row": 41,
+    "col_locator": "AQ41:AT41",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1837",
+    "name": "1,1,1,2,2-五氟乙烷(HFC-125)，CHF2CF3",
+    "gwp": "3170",
+    "note": null,
+    "source_row": 42,
+    "col_locator": "AQ42:AT42",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1838",
+    "name": "一氟甲烷(HFC-41)，CH3F",
+    "gwp": "116",
+    "note": null,
+    "source_row": 43,
+    "col_locator": "AQ43:AT43",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1839",
+    "name": "二氟甲烷(HFC-32)，CH2F2",
+    "gwp": "677",
+    "note": null,
+    "source_row": 44,
+    "col_locator": "AQ44:AT44",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1840",
+    "name": "三氟甲烷(HFC-23)，CHF3",
+    "gwp": "12400",
+    "note": null,
+    "source_row": 45,
+    "col_locator": "AQ45:AT45",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1841",
+    "name": "二氟一氯甲烷（HCFC-22），CHF2Cl",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 46,
+    "col_locator": "AQ46:AT46",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1842",
+    "name": "R-401C，HCFC-22/HFC-152a/HCFC-124(33.0/15.0/52.0)",
+    "gwp": "20.7",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 47,
+    "col_locator": "AQ47:AT47",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1843",
+    "name": "R-402A，HFC-125/HC-290/HCFC-22(60.0/2.0/38.0)",
+    "gwp": "1902",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 48,
+    "col_locator": "AQ48:AT48",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1844",
+    "name": "R-402B，HFC-125/HC-290/HCFC-22(38.0/2.0/60.0)",
+    "gwp": "1204.6",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 49,
+    "col_locator": "AQ49:AT49",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1845",
+    "name": "R-403A，HC-290/HCFC-22/PFC-218(5.0/75.0/20.0)",
+    "gwp": "1780",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 50,
+    "col_locator": "AQ50:AT50",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1846",
+    "name": "R-403B，HC-290/HCFC-22/PFC-218(5.0/56.0/39.0)",
+    "gwp": "3471",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 51,
+    "col_locator": "AQ51:AT51",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1847",
+    "name": "R-405A，HCFC-22/HFC-152a/HCFC-142b/PFC-318(45.0/7.0/5.5/42.5)",
+    "gwp": "4064.16",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 52,
+    "col_locator": "AQ52:AT52",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1848",
+    "name": "R-406A, HCFC-22/HC-600a/HCFC-142b (55.0/14.0/41.0)",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 53,
+    "col_locator": "AQ53:AT53",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1849",
+    "name": "R-407D，HFC-32/HFC-125/HFC-134a(15.0/15.0/70.0)",
+    "gwp": "1487.05",
+    "note": null,
+    "source_row": 54,
+    "col_locator": "AQ54:AT54",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1850",
+    "name": "R-407E，HFC-32/HFC-125/HFC-134a(25.0/15.0/60.0)",
+    "gwp": "1424.75",
+    "note": null,
+    "source_row": 55,
+    "col_locator": "AQ55:AT55",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1851",
+    "name": "R-409A, HCFC-22/HCFC-124/HCFC-142b (60.0/25.0/15.0)",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 56,
+    "col_locator": "AQ56:AT56",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1852",
+    "name": "R-409B, HCFC-22/HCFC-124/HCFC-142b (65.0/25.0/10.0)",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 57,
+    "col_locator": "AQ57:AT57",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1853",
+    "name": "R-410B，HFC-32/HFC-125(45.0/55.0)",
+    "gwp": "2048.15",
+    "note": null,
+    "source_row": 58,
+    "col_locator": "AQ58:AT58",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1854",
+    "name": "R-411A，HC-1270/HCFC-22/HFC-152a(1.5/87.5/11.0)",
+    "gwp": "15.18",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 59,
+    "col_locator": "AQ59:AT59",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1855",
+    "name": "R-411B，HC-1270/HCFC-22/HFC-152a(3.0/94.0/3.0)",
+    "gwp": "4.14",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 60,
+    "col_locator": "AQ60:AT60",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1856",
+    "name": "R-411C，HC-1270/HCFC-22/HFC-152a(3.0/95.5/1.5)",
+    "gwp": "2.07",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 61,
+    "col_locator": "AQ61:AT61",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1857",
+    "name": "R-412A，HCFC-22/PFC-218/HCFC-142b(70.0/5.0/25.0)",
+    "gwp": "445",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 62,
+    "col_locator": "AQ62:AT62",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1858",
+    "name": "R-414A, HCFC-22/HCFC-124/HC-600a/HCFC-142b (51.0/28.5/4.0/16.5)",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 63,
+    "col_locator": "AQ63:AT63",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1859",
+    "name": "R-414B, HCFC-22/HCFC-124/HC-600a/HCFC-142b (50.0/39.0/1.5/9.5)",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 64,
+    "col_locator": "AQ64:AT64",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1860",
+    "name": "R-415A，HCFC-22/HFC-152a(82.0/18.0)",
+    "gwp": "24.84",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 65,
+    "col_locator": "AQ65:AT65",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1861",
+    "name": "R-415B，HCFC-22/HFC-152a(25.0/75.0)",
+    "gwp": "103.5",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 66,
+    "col_locator": "AQ66:AT66",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1862",
+    "name": "R-416A，HFC-134a/HCFC-124/HC-600(59.0/39.5/1.5)",
+    "gwp": "767",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 67,
+    "col_locator": "AQ67:AT67",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1863",
+    "name": "R-418A，HC-290/HCFC-22/HFC-152a(1.5/96.0/2.5)",
+    "gwp": "3.45",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 68,
+    "col_locator": "AQ68:AT68",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1864",
+    "name": "R-419A，HFC-125/HFC-134a/HE-E170(77.0/19.0/4.0)",
+    "gwp": "2687.9",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 69,
+    "col_locator": "AQ69:AT69",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1865",
+    "name": "R-420A，HFC-134a/HCFC-142b(88.0/12.0)",
+    "gwp": "1144",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 70,
+    "col_locator": "AQ70:AT70",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1866",
+    "name": "R-421A，HFC-125/HFC-134a(58.0/42.0)",
+    "gwp": "2384.6",
+    "note": null,
+    "source_row": 71,
+    "col_locator": "AQ71:AT71",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1867",
+    "name": "R-421B，HFC-125/HFC-134a(85.0/15.0)",
+    "gwp": "2889.5",
+    "note": null,
+    "source_row": 72,
+    "col_locator": "AQ72:AT72",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1868",
+    "name": "R-422A，HFC-125/HFC-134a/HC-600a(85.1/11.5/3.4)",
+    "gwp": "2847.17",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 73,
+    "col_locator": "AQ73:AT73",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1869",
+    "name": "R-422B，HFC-125/HFC-134a/HC-600a(55.0/42.0/3.0)",
+    "gwp": "2289.5",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 74,
+    "col_locator": "AQ74:AT74",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1870",
+    "name": "R-422C，HFC-125/HFC-134a/HC-600a(82.0/15.0/3.0)",
+    "gwp": "2794.4",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 75,
+    "col_locator": "AQ75:AT75",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1871",
+    "name": "R-500，CFC-12/HFC-152a(73.8/26.2)",
+    "gwp": "36.156",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 76,
+    "col_locator": "AQ76:AT76",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1872",
+    "name": "R-501, HCFC-22/CFC-12 (75.0/25.0)",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 77,
+    "col_locator": "AQ77:AT77",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1873",
+    "name": "R-502, HCFC-22/CFC-115 (48.8/51.2)",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 78,
+    "col_locator": "AQ78:AT78",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1874",
+    "name": "R-503，HFC-23/CFC-13(40.1/59.9)",
+    "gwp": "4972.4",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 79,
+    "col_locator": "AQ79:AT79",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1875",
+    "name": "R-504，HFC-32/CFC-115(48.2/51.8)",
+    "gwp": "326.314",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 80,
+    "col_locator": "AQ80:AT80",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1876",
+    "name": "R-505, CFC-12/HCFC-31 (78.0/22.0)",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 81,
+    "col_locator": "AQ81:AT81",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1877",
+    "name": "R-506, CFC-31/CFC-114 (55.1/44.9)",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 82,
+    "col_locator": "AQ82:AT82",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1878",
+    "name": "R-507A，HFC-125/HFC-143a(50.0/50.0)",
+    "gwp": "3985",
+    "note": null,
+    "source_row": 83,
+    "col_locator": "AQ83:AT83",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1879",
+    "name": "R-508A，HFC-23/PFC-116(39.0/61.0)",
+    "gwp": "11607",
+    "note": null,
+    "source_row": 84,
+    "col_locator": "AQ84:AT84",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1880",
+    "name": "R-508B，HFC-23/PFC-116(46.0/54.0)",
+    "gwp": "11698",
+    "note": null,
+    "source_row": 85,
+    "col_locator": "AQ85:AT85",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1881",
+    "name": "R-509A，HCFC-22/PFC-218(44.0/56.0)",
+    "gwp": "4984",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 86,
+    "col_locator": "AQ86:AT86",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1882",
+    "name": "R-600A，異丁烷(CH3)CHCH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 87,
+    "col_locator": "AQ87:AT87",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1883",
+    "name": "FC-77，全氟混合物",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 88,
+    "col_locator": "AQ88:AT88",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1884",
+    "name": "蒙特婁列管冷媒",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 89,
+    "col_locator": "AQ89:AT89",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1885",
+    "name": "C4F6，六氟丁二烯",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 90,
+    "col_locator": "AQ90:AT90",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1886",
+    "name": "全氟環戊烯(Perfluorocyclopentene)，c-C5F8",
+    "gwp": "2",
+    "note": null,
+    "source_row": 91,
+    "col_locator": "AQ91:AT91",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1887",
+    "name": "C4F8O",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 92,
+    "col_locator": "AQ92:AT92",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1888",
+    "name": "COF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 93,
+    "col_locator": "AQ93:AT93",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG1889",
+    "name": "F2",
+    "gwp": "0",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 94,
+    "col_locator": "AQ94:AT94",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18A0",
+    "name": "CFC-11，CCl3F ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 95,
+    "col_locator": "AQ95:AT95",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18A1",
+    "name": "CFC-12，CCl2F2 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 96,
+    "col_locator": "AQ96:AT96",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18A2",
+    "name": "CFC-13，CClF3 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 97,
+    "col_locator": "AQ97:AT97",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18A3",
+    "name": "CFC-112，CCl2FCCl2F ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 98,
+    "col_locator": "AQ98:AT98",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18A4",
+    "name": "CFC-112a，CCl3FCClF2 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 99,
+    "col_locator": "AQ99:AT99",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18A5",
+    "name": "CFC-113，CCl2FCClF2 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 100,
+    "col_locator": "AQ100:AT100",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18A6",
+    "name": "CFC-113a，CCl3CF2 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 101,
+    "col_locator": "AQ101:AT101",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18A7",
+    "name": "CFC-114，CClF2CClF2 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 102,
+    "col_locator": "AQ102:AT102",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18A8",
+    "name": "CFC-114a，CCl2FCF3 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 103,
+    "col_locator": "AQ103:AT103",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18A9",
+    "name": "CFC-115，CClF2CF3 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 104,
+    "col_locator": "AQ104:AT104",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18AA",
+    "name": "E-R316c，trans cyc (-CClFCF2CF2CClF-)",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 105,
+    "col_locator": "AQ105:AT105",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18AB",
+    "name": "Z-R316c ，cis cyc (-CClFCF2CF2CClF-)",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 106,
+    "col_locator": "AQ106:AT106",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18AC",
+    "name": "CFC 1112，CClF=CClF ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 107,
+    "col_locator": "AQ107:AT107",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18AD",
+    "name": "CFC 1112a，CCl2=CF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 108,
+    "col_locator": "AQ108:AT108",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18AE",
+    "name": "1,1,1,2,2,3,3-七氟丙烷(HFC-227ca)，CF3CF2CHF2",
+    "gwp": "2640",
+    "note": null,
+    "source_row": 109,
+    "col_locator": "AQ109:AT109",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18AF",
+    "name": "1,1,1,2,2-五氟丙烷(HFC-245cb)，CF3CF2CH3",
+    "gwp": "4620",
+    "note": null,
+    "source_row": 110,
+    "col_locator": "AQ110:AT110",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18B0",
+    "name": "1,1,2,3,3-五氟丙烷(HFC-245ea)，CHF2CHFCHF2",
+    "gwp": "235",
+    "note": null,
+    "source_row": 111,
+    "col_locator": "AQ111:AT111",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18B1",
+    "name": "1,1,1,2,3-五氟丙烷(HFC-245eb)，CH2FCHFCF3",
+    "gwp": "290",
+    "note": null,
+    "source_row": 112,
+    "col_locator": "AQ112:AT112",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18B2",
+    "name": "1,1,1-三氟丙烷(HFC-263fb)，CH3CH2CF3",
+    "gwp": "76",
+    "note": null,
+    "source_row": 113,
+    "col_locator": "AQ113:AT113",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18B3",
+    "name": "2,2-二氟丙烷(HFC-272ca)，CH3CF2CH3",
+    "gwp": "144",
+    "note": null,
+    "source_row": 114,
+    "col_locator": "AQ114:AT114",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18B4",
+    "name": "1,1,1,2,2,3,3,4,4-九氟丁烷(HFC-329p)，CHF2CF2CF2CF3",
+    "gwp": "2360",
+    "note": null,
+    "source_row": 115,
+    "col_locator": "AQ115:AT115",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18BC",
+    "name": "(順)1,1,1,3,3,3-六氟2-丁烯((Z)-HFC-1336)，CF3CH=CHCF3(Z)",
+    "gwp": "2",
+    "note": null,
+    "source_row": 116,
+    "col_locator": "AQ116:AT116",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18C2",
+    "name": "HCFC-21，CHCl2F ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 117,
+    "col_locator": "AQ117:AT117",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18C3",
+    "name": "HCFC-31，CH2ClF",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 118,
+    "col_locator": "AQ118:AT118",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18C4",
+    "name": "HCFC-121，CHCl2CCl2F",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 119,
+    "col_locator": "AQ119:AT119",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18C5",
+    "name": "HCFC-122，CHCl2CF2Cl",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 120,
+    "col_locator": "AQ120:AT120",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18C6",
+    "name": "HCFC-122a，CHFClCFCl2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 121,
+    "col_locator": "AQ121:AT121",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18C7",
+    "name": "HCFC-123，CHCl2CF3 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 122,
+    "col_locator": "AQ122:AT122",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18C8",
+    "name": "HCFC-123a，CHClFCF2Cl",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 123,
+    "col_locator": "AQ123:AT123",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18C9",
+    "name": "HCFC-124，CHClFCF3 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 124,
+    "col_locator": "AQ124:AT124",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18CA",
+    "name": "HCFC-124a，CHF2CClF2 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 125,
+    "col_locator": "AQ125:AT125",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18CB",
+    "name": "HCFC-132，CHClFCHClF",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 126,
+    "col_locator": "AQ126:AT126",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18CC",
+    "name": "HCFC-132a，CHCl2CHF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 127,
+    "col_locator": "AQ127:AT127",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18CD",
+    "name": "HCFC-132c，CH2FCFCl2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 128,
+    "col_locator": "AQ128:AT128",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18CE",
+    "name": "HCFC-133a，CH2ClCF3 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 129,
+    "col_locator": "AQ129:AT129",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18CF",
+    "name": "HCFC-141，CH2ClCHClF",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 130,
+    "col_locator": "AQ130:AT130",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18D0",
+    "name": "HCFC-141b，CH3CCl2F ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 131,
+    "col_locator": "AQ131:AT131",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18D1",
+    "name": "HCFC-142b，CH3CClF2 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 132,
+    "col_locator": "AQ132:AT132",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18D2",
+    "name": "HCFC-225ca，CHCl2CF2CF3 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 133,
+    "col_locator": "AQ133:AT133",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18D3",
+    "name": "HCFC-225cb，CHClFCF2CClF2 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 134,
+    "col_locator": "AQ134:AT134",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18D4",
+    "name": "(E)-1-Chloro-3,3,3-trifluoroprop-1-ene，trans-CF3CH=CHCl，HCFO-1233zd(E)，(E)-CF3CH=CHCl",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 135,
+    "col_locator": "AQ135:AT135",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18D5",
+    "name": "HCFO-1233zd(Z) ，(Z)-CF3CH=CHCl",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 136,
+    "col_locator": "AQ136:AT136",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18D6",
+    "name": "(e)-1-chloro-2-fluoroethene ，(E/Z)-CHCl=CHF",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 137,
+    "col_locator": "AQ137:AT137",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18D7",
+    "name": "Methyl chloroform，CH3CCl3 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 138,
+    "col_locator": "AQ138:AT138",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18D8",
+    "name": "Carbon tetrachloride，CCl4  ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 139,
+    "col_locator": "AQ139:AT139",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18D9",
+    "name": "Methyl chloride，CH3Cl    ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 140,
+    "col_locator": "AQ140:AT140",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18DA",
+    "name": "Methylene chloride ，CH2Cl2  ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 141,
+    "col_locator": "AQ141:AT141",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18DB",
+    "name": "Chloroform ，CHCl3  ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 142,
+    "col_locator": "AQ142:AT142",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18DC",
+    "name": "Chloroethane，CH3CH2Cl ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 143,
+    "col_locator": "AQ143:AT143",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18DE",
+    "name": "1,1,2-trichloroethene，CHCl=CCl2 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 144,
+    "col_locator": "AQ144:AT144",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18DF",
+    "name": "1,1,2,2-tetrachloroethene，CCl2=CCl2 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 145,
+    "col_locator": "AQ145:AT145",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18E0",
+    "name": "2-chloropropane ，CH3CHClCH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 146,
+    "col_locator": "AQ146:AT146",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18E1",
+    "name": "1-chlorobutane，CH3(CH2)2CH2Cl",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 147,
+    "col_locator": "AQ147:AT147",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18E2",
+    "name": "Tribromomethane，CHBr3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 148,
+    "col_locator": "AQ148:AT148",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18E3",
+    "name": "Halon-1011，CH2BrCl ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 149,
+    "col_locator": "AQ149:AT149",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18E4",
+    "name": "Bromoethane，CH3CH2Br",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 150,
+    "col_locator": "AQ150:AT150",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18E5",
+    "name": "1,2-dibromoethane，CH2BrCH2Br ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 151,
+    "col_locator": "AQ151:AT151",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18E6",
+    "name": "1-bromopropane，CH3CH2CH2Br",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 152,
+    "col_locator": "AQ152:AT152",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18E7",
+    "name": "2-bromopropane，CH3CHBrCH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 153,
+    "col_locator": "AQ153:AT153",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18E8",
+    "name": "Pentadecafluorotriethylamine ，N(C2F5)3 ",
+    "gwp": "10300",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 154,
+    "col_locator": "AQ154:AT154",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18E9",
+    "name": "Heptacosafluorotributylamine，N(CF2CF2CF2CF3)3",
+    "gwp": "8490",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 155,
+    "col_locator": "AQ155:AT155",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18EA",
+    "name": "Perfluorotripentylamine ，N(CF2CF2CF2CF2CF3)3",
+    "gwp": "7260",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 156,
+    "col_locator": "AQ156:AT156",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18EB",
+    "name": "Heptafluoroisobutyronitrile，(CF3)2CFCN",
+    "gwp": "2750",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 157,
+    "col_locator": "AQ157:AT157",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18EC",
+    "name": "三氟甲基五氟化硫((Trifluoromethyl) sulphur pentafluoride)，SF5CF3",
+    "gwp": "17400",
+    "note": null,
+    "source_row": 158,
+    "col_locator": "AQ158:AT158",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18ED",
+    "name": "硫醯氟(Sulphuryl fluoride)，SO2F2",
+    "gwp": "4090",
+    "note": null,
+    "source_row": 159,
+    "col_locator": "AQ159:AT159",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18EF",
+    "name": "Hexafluorocyclobutene ，cyc (-CF=CFCF2CF2-) ",
+    "gwp": "126",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 160,
+    "col_locator": "AQ160:AT160",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18F0",
+    "name": "PFC-c-318 ，cyc (-CF2CF2CF2CF2-) ",
+    "gwp": "10200",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 161,
+    "col_locator": "AQ161:AT161",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18F1",
+    "name": "Octafluorocyclopentene，cyc (-CF=CFCF2CF2CF2-) ",
+    "gwp": "78.1",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 162,
+    "col_locator": "AQ162:AT162",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18F2",
+    "name": "全氟庚烷(PFC-61-16)，n-C7F16",
+    "gwp": "7820",
+    "note": null,
+    "source_row": 163,
+    "col_locator": "AQ163:AT163",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18F3",
+    "name": "全氟辛烷(PFC-71-18)，C8F18",
+    "gwp": "7620",
+    "note": null,
+    "source_row": 164,
+    "col_locator": "AQ164:AT164",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18F5",
+    "name": "順式全氟萘烷(Perfluorodecalin(cis))，Z-C10F18",
+    "gwp": "7240",
+    "note": null,
+    "source_row": 165,
+    "col_locator": "AQ165:AT165",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18F6",
+    "name": "反式全氟萘烷(Perfluorodecalin(trans))，E-C10F18",
+    "gwp": "6290",
+    "note": null,
+    "source_row": 166,
+    "col_locator": "AQ166:AT166",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18FB",
+    "name": "2-全氟丁烯(Perfluorobut-2-ene)，CF3CF=CFCF3",
+    "gwp": "2",
+    "note": null,
+    "source_row": 167,
+    "col_locator": "AQ167:AT167",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18FC",
+    "name": "HFE-125，CHF2OCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 168,
+    "col_locator": "AQ168:AT168",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18FD",
+    "name": "HFE-134，CHF2OCHF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 169,
+    "col_locator": "AQ169:AT169",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18FE",
+    "name": "HFE-143a，CH3OCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 170,
+    "col_locator": "AQ170:AT170",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18FF",
+    "name": "HFE-227ea，CF3CHFOCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 171,
+    "col_locator": "AQ171:AT171",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18G0",
+    "name": "HCFE-235ca2 (enflurane)，CHF2OCF2CHFCl",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 172,
+    "col_locator": "AQ172:AT172",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18G1",
+    "name": "HCFE-235da2(isoflurane)，CHF2OCHClCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 173,
+    "col_locator": "AQ173:AT173",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18G2",
+    "name": "HFE-236ca，CHF2OCF2CHF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 174,
+    "col_locator": "AQ174:AT174",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18G3",
+    "name": "HFE-236ea2 (desflurane)，CHF2OCHFCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 175,
+    "col_locator": "AQ175:AT175",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18G4",
+    "name": "HFE-236fa，CF3CH2OCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 176,
+    "col_locator": "AQ176:AT176",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18G5",
+    "name": "HFE-245cb2，CH3OCF2CHF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 177,
+    "col_locator": "AQ177:AT177",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18G6",
+    "name": "HFE-245fa1，CHF2CH2OCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 178,
+    "col_locator": "AQ178:AT178",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18G7",
+    "name": "HFE-245fa2，CHF2OCH2CF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 179,
+    "col_locator": "AQ179:AT179",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18G8",
+    "name": "2,2,3,3,3-Pentafluoropropan-1-ol，CF3CF2CH2OH",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 180,
+    "col_locator": "AQ180:AT180",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18G9",
+    "name": "HFE-254cb1，CH3OCF2CHF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 181,
+    "col_locator": "AQ181:AT181",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18GA",
+    "name": "HFE-263mf，CF3CH2OCH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 182,
+    "col_locator": "AQ182:AT182",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18GB",
+    "name": "HFE-263fb2，CF3CH2OCH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 183,
+    "col_locator": "AQ183:AT183",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18GC",
+    "name": "HFE-263m1，CF3OCH2CH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 184,
+    "col_locator": "AQ184:AT184",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18GE",
+    "name": "HFE-329mcc2，CHF2CF2OCF2CF3 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 185,
+    "col_locator": "AQ185:AT185",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18GF",
+    "name": "HFE-338mmz1，(CF3)2CHOCHF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 186,
+    "col_locator": "AQ186:AT186",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18H0",
+    "name": "HFE-338mcf2，CF3CH2OCF2CF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 187,
+    "col_locator": "AQ187:AT187",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18H1",
+    "name": "Sevoflurane (HFE-347mmz1)，(CF3)2CHOCH2F",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 188,
+    "col_locator": "AQ188:AT188",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18H2",
+    "name": "HFE-347mcc3，CH3OCF2CF2CF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 189,
+    "col_locator": "AQ189:AT189",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18H3",
+    "name": "HFE-347mcf2 CHF2CH2OCF2CF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 190,
+    "col_locator": "AQ190:AT190",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18H4",
+    "name": "HFE-347pcf2，CHF2CF2OCH2CF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 191,
+    "col_locator": "AQ191:AT191",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18H5",
+    "name": "HFE-347mmy1，(CF3)2CFOCH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 192,
+    "col_locator": "AQ192:AT192",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18H6",
+    "name": "HFE-356mec3，CH3OCF2CHFCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 193,
+    "col_locator": "AQ193:AT193",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18H7",
+    "name": "HFE-356mff2，CF3CH2OCH2CF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 194,
+    "col_locator": "AQ194:AT194",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18H8",
+    "name": "HFE-356pcf2，CHF2CH2OCF2CHF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 195,
+    "col_locator": "AQ195:AT195",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18H9",
+    "name": "HFE-356pcf3，CHF2OCH2CF2CHF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 196,
+    "col_locator": "AQ196:AT196",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18HA",
+    "name": "HFE-356pcc3，CH3OCF2CF2CHF",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 197,
+    "col_locator": "AQ197:AT197",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18HB",
+    "name": "HFE-356mmz1，(CF3)2CHOCH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 198,
+    "col_locator": "AQ198:AT198",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18HD",
+    "name": "HFE-365mcf2，CF3CF2OCH2CH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 199,
+    "col_locator": "AQ199:AT199",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18HE",
+    "name": "HFE-374pc2，CHF2CF2OCH2CH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 200,
+    "col_locator": "AQ200:AT200",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18I0",
+    "name": "2,2,3,3,4,4,5,5-Octafluorocyclopentanol，-(CF2)4CH(OH)- ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 201,
+    "col_locator": "AQ201:AT201",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18I1",
+    "name": "HFE-43-10pccc124 (H-Galden 1040x, HG-11)，CHF2OCF2OC2F4OCHF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 202,
+    "col_locator": "AQ202:AT202",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18I2",
+    "name": "HFE-449sl (HFE-7100)，C4F9OCH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 203,
+    "col_locator": "AQ203:AT203",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18I3",
+    "name": "n-HFE-7100，n-C4H9OCH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 204,
+    "col_locator": "AQ204:AT204",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18I4",
+    "name": "i-HFE-7100，i-C4F9OCH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 205,
+    "col_locator": "AQ205:AT205",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18I5",
+    "name": "HFE-569sf2(HFE-7200)，C4F9OC2H5",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 206,
+    "col_locator": "AQ206:AT206",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18I6",
+    "name": "n-HFE-7200，n-C4F9OC2H5",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 207,
+    "col_locator": "AQ207:AT207",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18I7",
+    "name": "i-HFE-7200，i-C4F9OC2H5",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 208,
+    "col_locator": "AQ208:AT208",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18I8",
+    "name": "HFE-7300，(CF3)2CFCFOC2H5CF2CF2CF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 209,
+    "col_locator": "AQ209:AT209",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18I9",
+    "name": "HFE-7500，n-C3F7CFOC2H5CF(CF3)2 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 210,
+    "col_locator": "AQ210:AT210",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18IA",
+    "name": "HFE-236ca12(HG-10)，CHF2OCF2OCHF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 211,
+    "col_locator": "AQ211:AT211",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18IB",
+    "name": "HFE-338pcc13(HG-01)，CHF2OCF2CF2OCHF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 212,
+    "col_locator": "AQ212:AT212",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18IC",
+    "name": "1,1,1,3,3,3-Hexafluoropropan-2-ol，(CF3)2CHOH",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 213,
+    "col_locator": "AQ213:AT213",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18ID",
+    "name": "HG-02，HF2C-(OCF2CF2)2-OCF2H",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 214,
+    "col_locator": "AQ214:AT214",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18IE",
+    "name": "HG-03，HF2C-(OCF2CF2)3-OCF2H",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 215,
+    "col_locator": "AQ215:AT215",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18IF",
+    "name": "HG-20，HF2C-(OCF2)2-OCF2H",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 216,
+    "col_locator": "AQ216:AT216",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18J0",
+    "name": "HG-21，HF2C-OCF2CF2OC-F2OCF2O-CF2H",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 217,
+    "col_locator": "AQ217:AT217",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18J1",
+    "name": "HG-30，HF2C-(OCF2)3-OCF2H",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 218,
+    "col_locator": "AQ218:AT218",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18J2",
+    "name": "1-Ethoxy-1,1,2,2,3,3,3-heptafluoropropane，CF3CF2CF2OCH2CH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 219,
+    "col_locator": "AQ219:AT219",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18J4",
+    "name": "1,1,2,2-Tetrafluoro-1-(fluoromethoxy)ethane，CH2FOCF2CF2H",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 220,
+    "col_locator": "AQ220:AT220",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18J5",
+    "name": "2-Ethoxy-3,3,4,4,5-pentafluorotetrahydro-2,5-bis[1,2,2,2- tetrafluoro-1-(trifluoromethyl)ethyl]-furan，C12H5F19O2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 221,
+    "col_locator": "AQ221:AT221",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18J6",
+    "name": "Fluoro(methoxy)methane CH3OCH2F",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 222,
+    "col_locator": "AQ222:AT222",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18J7",
+    "name": "Difluoro(methoxy)methane，CH3OCHF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 223,
+    "col_locator": "AQ223:AT223",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18J8",
+    "name": "Fluoro(fluoromethoxy)methane，CH2FOCH2F",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 224,
+    "col_locator": "AQ224:AT224",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18J9",
+    "name": "Difluoro(fluoromethoxy)methane，CH2FOCHF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 225,
+    "col_locator": "AQ225:AT225",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18JA",
+    "name": "Trifluoro(fluoromethoxy)methane，CH2FOCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 226,
+    "col_locator": "AQ226:AT226",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18JB",
+    "name": "HG'-01，CH3OCF2CF2OCH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 227,
+    "col_locator": "AQ227:AT227",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18JC",
+    "name": "HG'-02，CH3O(CF2CF2O)2CH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 228,
+    "col_locator": "AQ228:AT228",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18JD",
+    "name": "HG'-03，CH3O(CF2CF2O)3CH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 229,
+    "col_locator": "AQ229:AT229",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18JE",
+    "name": "HFE-329me3，CF3CFHCF2OCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 230,
+    "col_locator": "AQ230:AT230",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18K2",
+    "name": "2-Chloro-1,1,2-trifluoro-1-methoxyethane CH3OCF2CHFCl",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 231,
+    "col_locator": "AQ231:AT231",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18K3",
+    "name": "PFPMIE (perfluoropolymethylisopropyl ether)，CF3OCF(CF3) /CF2OCF2OCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 232,
+    "col_locator": "AQ232:AT232",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18K5",
+    "name": "Trifluoromethyl formate，HCOOCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 233,
+    "col_locator": "AQ233:AT233",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18K6",
+    "name": "Perfluoroethyl formate，HCOOCF2CF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 234,
+    "col_locator": "AQ234:AT234",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18K7",
+    "name": "Perfluoropropyl formate，HCOOCF2CF2CF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 235,
+    "col_locator": "AQ235:AT235",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18K8",
+    "name": "Perfluorobutyl formate，HCOOCF2CF2CF2CF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 236,
+    "col_locator": "AQ236:AT236",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18K9",
+    "name": "2,2,2-Trifluoroethyl formate，HCOOCH2CF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 237,
+    "col_locator": "AQ237:AT237",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18KA",
+    "name": "3,3,3-Trifluoropropyl formate，HCOOCH2CH2CF3 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 238,
+    "col_locator": "AQ238:AT238",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18KB",
+    "name": "1,2,2,2-Tetrafluoroethyl formate，HCOOCHFCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 239,
+    "col_locator": "AQ239:AT239",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18KC",
+    "name": "1,1,1,3,3,3-Hexafluoropropan-2-yl formate，HCOOCH(CF3)2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 240,
+    "col_locator": "AQ240:AT240",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18KD",
+    "name": "Formic acid，1,1,1,3,3,3-hexafluoropropan-2-ol，(CF3)2CHOCHO",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 241,
+    "col_locator": "AQ241:AT241",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18KE",
+    "name": "Perfluorobutyl acetate，CH3COOCF2CF2CF2CF3 ",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 242,
+    "col_locator": "AQ242:AT242",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18KF",
+    "name": "Perfluoropropyl acetate，CH3COOCF2CF2CF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 243,
+    "col_locator": "AQ243:AT243",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18L0",
+    "name": "Perfluoroethyl acetate，CH3COOCF2CF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 244,
+    "col_locator": "AQ244:AT244",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18L1",
+    "name": "Trifluoromethyl acetate，CH3COOCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 245,
+    "col_locator": "AQ245:AT245",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18L2",
+    "name": "Methyl carbonofluoridate，FCOOCH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 246,
+    "col_locator": "AQ246:AT246",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18L3",
+    "name": "1,1-Difluoroethyl carbonofluoridate，FCOOCF2CH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 247,
+    "col_locator": "AQ247:AT247",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18L4",
+    "name": "1,1-Difluoroethyl 2,2,2-trifluoroacetate，CF3COOCF2CH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 248,
+    "col_locator": "AQ248:AT248",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18L5",
+    "name": "Ethenyl 2,2,2-trifluoroacetate，CF3COOCH=CH2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 249,
+    "col_locator": "AQ249:AT249",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18L6",
+    "name": "Ethyl 2,2,2-trifluoroacetate，CF3COOCH2CH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 250,
+    "col_locator": "AQ250:AT250",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18L7",
+    "name": "Prop-2-enyl 2,2,2-trifluoroacetate，CF3COOCH2CH=CH2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 251,
+    "col_locator": "AQ251:AT251",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18L8",
+    "name": "2,2,2-Trifluoroethyl 2,2,2-trifluoroacetate，CF3COOCH2CF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 252,
+    "col_locator": "AQ252:AT252",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18L9",
+    "name": "Methyl 2,2,2-trifluoroacetate，CF3COOCH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 253,
+    "col_locator": "AQ253:AT253",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18LA",
+    "name": "Methyl 2,2-difluoroacetate，HCF2COOCH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 254,
+    "col_locator": "AQ254:AT254",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18LB",
+    "name": "Difluoromethyl 2,2,2-trifluoroacetate，CF3COOCHF2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 255,
+    "col_locator": "AQ255:AT255",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18LC",
+    "name": "2,2,3,3,4,4,4-Heptafluorobutan-1-ol，C3F7CH2OH",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 256,
+    "col_locator": "AQ256:AT256",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18LD",
+    "name": "1,1,2-Trifluoro-2-(trifluoromethoxy)-ethane，CHF2CHFOCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 257,
+    "col_locator": "AQ257:AT257",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18LE",
+    "name": "1-Ethoxy-1,1,2,3,3,3-hexafluoropropane，CF3CHFCF2OCH2CH3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 258,
+    "col_locator": "AQ258:AT258",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18LF",
+    "name": "1,1,1,2,2,3,3-Heptafluoro-3-(1,2,2,2- tetrafluoroethoxy)-propane，CF3CF2CF2OCHFCF3",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 259,
+    "col_locator": "AQ259:AT259",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18M0",
+    "name": "2,2,3,3-Tetrafluoro-1-propanol，CHF2CF2CH2OH",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 260,
+    "col_locator": "AQ260:AT260",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18M1",
+    "name": "2,2,3,4,4,4-Hexafluoro-1-butanol，CF3CHFCF2CH2OH",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 261,
+    "col_locator": "AQ261:AT261",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18M2",
+    "name": "2,2,3,3,4,4,4-Heptafluoro-1-butanol，CF3CF2CF2CH2OH",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 262,
+    "col_locator": "AQ262:AT262",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18M4",
+    "name": "perfluoro-2-methyl-3-pentanone，CF3CF2C(O)CF(CF3)2",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 263,
+    "col_locator": "AQ263:AT263",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18M7",
+    "name": "2,2-Difluoroethanol，CHF2CH2OH",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 264,
+    "col_locator": "AQ264:AT264",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18M8",
+    "name": "2,2,2-Trifluoroethanol，CF3CH2OH",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 265,
+    "col_locator": "AQ265:AT265",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18M9",
+    "name": "1,1'-Oxybis[2-(difluoromethoxy)-1,1,2,2-tetrafluoroethane，HCF2O(CF2CF2O)2CF2H",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 266,
+    "col_locator": "AQ266:AT266",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18MA",
+    "name": "1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12-hexadecafluoro-2,5,8,11-Tetraoxadodecane，HCF2O(CF2CF2O)3CF2H",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 267,
+    "col_locator": "AQ267:AT267",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18MB",
+    "name": "1,1,3,3,4,4,6,6,7,7,9,9,10,10,12,12,13,13,15,15-eicosafluoro-2,5,8,11,14-Pentaoxapentadecane，HCF2O(CF2CF2O)4CF2H，HG-04",
+    "gwp": "停用",
+    "note": "非氣候法定義之溫室氣體以「0」計",
+    "source_row": 268,
+    "col_locator": "AQ268:AT268",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18MC",
+    "name": "Perfluorotripropylamine，N(CF2CF2CF3)3 ",
+    "gwp": "9030",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 269,
+    "col_locator": "AQ269:AT269",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18MD",
+    "name": "1,1-二氟乙烯(HFC-1132a)，CH2=CF2",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 270,
+    "col_locator": "AQ270:AT270",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18ME",
+    "name": "一氟乙烯(HFC-1141)，CH2=CHF",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 271,
+    "col_locator": "AQ271:AT271",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18MF",
+    "name": "(順)1,2,3,3,3-五氟1-丙烯((Z)-HFC-1225ye)，CF3CF=CHF(Z)",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 272,
+    "col_locator": "AQ272:AT272",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18N0",
+    "name": "(反)1,2,3,3,3-五氟1-丙烯((E)-HFC-1225ye)，CF3CF=CHF(E)",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 273,
+    "col_locator": "AQ273:AT273",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18N1",
+    "name": "(順)1,3,3,3-四氟1-丙烯((Z)-HFC-1234ze)，CF3CH=CHF(Z)",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 274,
+    "col_locator": "AQ274:AT274",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18N2",
+    "name": "2,3,3,3-四氟1-丙烯(HFC-1234yf)，CF3CF=CH2",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 275,
+    "col_locator": "AQ275:AT275",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18N3",
+    "name": "(反)1,3,3,3-四氟1-丙烯((E)-HFC-1234ze)，trans-CF3CH=CHF",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 276,
+    "col_locator": "AQ276:AT276",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18N4",
+    "name": "3,3,3-三氟1-丙烯(HFC-1243zf)，CF3CH=CH2",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 277,
+    "col_locator": "AQ277:AT277",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18N5",
+    "name": "2,2,4,4,4-五氟1-丁烯(HFC-1345zfc)，C2F5CH=CH2",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 278,
+    "col_locator": "AQ278:AT278",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18N6",
+    "name": "3,3,4,4,5,5,6,6,6-九氟己烯(3,3,4,4,5,5,6,6,6-Nonafluorohex-1-ene)，C4F9CH=CH2",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 279,
+    "col_locator": "AQ279:AT279",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18N7",
+    "name": "3,3,4,4,5,5,6,6,7,7,8,8,8-十三氟辛烯(3,3,4,4,5,5,6,6,7,7,8,8,8-Tridecafluorooct-1-ene)，C6F13CH=CH2",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 280,
+    "col_locator": "AQ280:AT280",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18N8",
+    "name": "3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-十七氟癸烯(3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-Hep-tadecafluorodec-1-ene)，C8F17CH=CH2",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 281,
+    "col_locator": "AQ281:AT281",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18N9",
+    "name": "PFC-c216，c-C3F6",
+    "gwp": "9200",
+    "note": null,
+    "source_row": 282,
+    "col_locator": "AQ282:AT282",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18NA",
+    "name": "全氟萘烷(PFC-91-18)，C10F18",
+    "gwp": "7190",
+    "note": null,
+    "source_row": 283,
+    "col_locator": "AQ283:AT283",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18NB",
+    "name": "全氟乙烯(PFC-1114)，CF2=CF2",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 284,
+    "col_locator": "AQ284:AT284",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18NC",
+    "name": "全氟丙烯(PFC-1216)，CF3CF=CF2",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 285,
+    "col_locator": "AQ285:AT285",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18ND",
+    "name": "1,3-全氟丁二烯(Perfluorobuta-1,3-diene)，CF2=CFCF=CF2",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 286,
+    "col_locator": "AQ286:AT286",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG18NE",
+    "name": "1-全氟丁烯(Perfluorobut-1-ene)，CF3CF2CF=CF2",
+    "gwp": "<1",
+    "note": "依公告「溫室氣體排放係數」僅須定性",
+    "source_row": 287,
+    "col_locator": "AQ287:AT287",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG0001",
+    "name": "HFO-1123，CHF=CF2",
+    "gwp": "0.005",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 288,
+    "col_locator": "AQ288:AT288",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG0002",
+    "name": "HFO-1336mzz(E)，(E)-CF3CH=CHCF3",
+    "gwp": "17.9",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 289,
+    "col_locator": "AQ289:AT289",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG0003",
+    "name": "3,3,3-trifluoro-2-(trifluoromethyl)prop-1-ene，(CF3)2C=CH2",
+    "gwp": "0.377",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 290,
+    "col_locator": "AQ290:AT290",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG0004",
+    "name": "1,1,2,2,3,3-hexa-fluorocyclo-pentane，cyc(-CF2CF2CF2CH2CH2-)",
+    "gwp": "120",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 291,
+    "col_locator": "AQ291:AT291",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG0005",
+    "name": "1,1,2,2,3,3,4-hep-tafluorocyclo-pentane，cyc(-CF2CF2CF2CHFCH2-)",
+    "gwp": "231",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 292,
+    "col_locator": "AQ292:AT292",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG0006",
+    "name": "1,3,3,4,4,5,5-heptafluoro-cyclopentene，cyc(-CF2CF2CF2CF=CH-)",
+    "gwp": "45.1",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 293,
+    "col_locator": "AQ293:AT293",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG0007",
+    "name": "(4s,5s)-1,1,2,2,3,3,4,5-octafluoro-cyclopentane，trans-cyc(-CF2CF2CF2CHFCHF-)",
+    "gwp": "258",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 294,
+    "col_locator": "AQ294:AT294",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG0008",
+    "name": "HFO-1438ezy(E)，(E)-(CF3)2CFCH=CHF",
+    "gwp": "8.22",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 295,
+    "col_locator": "AQ295:AT295",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG0009",
+    "name": "HFO-1447fz，CF3(CF2)2CH=CH2",
+    "gwp": "0.235",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 296,
+    "col_locator": "AQ296:AT296",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG0010",
+    "name": "1,3,3,4,4-penta-fluorocyclo-butene，cyc (-CH=CFCF2CF2-)",
+    "gwp": "92.4",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 297,
+    "col_locator": "AQ297:AT297",
+    "citation_id": "C-MOENV-CODES-V2"
+  },
+  {
+    "code": "GG0011",
+    "name": "3,3,4,4-tetra-fluorocyclo-butene，cyc (-CH=CHCF2CF2-)",
+    "gwp": "25.6",
+    "note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP",
+    "source_row": 298,
+    "col_locator": "AQ298:AT298",
+    "citation_id": "C-MOENV-CODES-V2"
+  }
+]

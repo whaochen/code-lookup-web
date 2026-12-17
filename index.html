@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>環境部溫室氣體盤查代碼速查器 | 晧脈元素庫 · Cl 氯</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1.5' y='1.5' width='29' height='29' rx='7' fill='%23080d1a' stroke='%23ffd740' stroke-width='2.2'/%3E%3Ctext x='16' y='16.8' text-anchor='middle' dominant-baseline='central' fill='%23ffffff' font-family='system-ui,sans-serif' font-weight='900' font-size='14'%3ECl%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="環境部《溫室氣體盤查作業相關代碼檔V2》附表七（設備）↔ 附表八（原燃物料）雙欄聯動配對工作台，附行業／郵遞區號輔助參考，零後端、零留存、逐列溯源。" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <script src="https://hao-element-matrix.pages.dev/badge.js" defer></script>
+</head>
+<body data-gwp-toolbox-url="https://gwp-toolbox.pages.dev/">
+  <!-- 預留晧脈元素庫雙層 Banner 插槽 -->
+  <div id="homai-banner-slot" data-slot="homai-header"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="element-tile" title="晧脈元素庫 · 元素 Cl（氯），第 17 號">
+          <span class="el-num">17</span>
+          <span class="el-sym">Cl</span>
+          <span class="el-name">Chlorine</span>
+        </div>
+        <div class="brand-text">
+          <h1 class="brand-title">溫室氣體盤查代碼速查器</h1>
+          <p class="brand-sub">環境部代碼檔 V2 · 附表七↔八聯動配對 · 零留存</p>
+        </div>
+      </div>
+
+      <nav class="tab-group" aria-label="主分頁切換">
+        <button class="tab-btn active" data-tab="workbench" id="tab-btn-workbench" type="button">
+          設備 ↔ 物料配對
+          <span class="tab-badge">358↔6,222</span>
+        </button>
+        <button class="tab-btn" data-tab="ref" id="tab-btn-ref" type="button">
+          行業與郵遞區號
+          <span class="tab-badge tab-badge-muted">輔助</span>
+        </button>
+        <button class="tab-btn" data-tab="guide" id="tab-btn-guide" type="button">
+          指南與來源依據
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="help-toggle-btn" title="開啟 3 步驟使用教學">❓ 怎麼用</button>
+        <button type="button" class="tray-toggle-btn" id="tray-toggle-btn" title="開啟已配對清單">
+          📋 配對清單 <span class="tray-count" id="tray-count">0</span>
+        </button>
+        <hao-element-badge symbol="Cl" theme="auto" compact="false"></hao-element-badge>
+        <button class="icon-btn" id="theme-toggle" type="button" title="切換深色／淺色模式">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 分頁 1：設備 ↔ 物料雙欄聯動工作台 ==================== -->
+  <section id="panel-workbench" class="tab-panel workbench-view active" aria-labelledby="tab-btn-workbench">
+    <!-- 三步驟可視化操作導覽條 -->
+    <div class="stepper-bar" id="stepper-bar" aria-label="操作步驟導引">
+      <div class="step-item is-active" id="step-1">
+        <span class="step-num" id="step-1-num">1</span>
+        <div class="step-body">
+          <strong>左欄選設備</strong>
+          <span id="step-1-desc">點左側任一設備（或點下方情境）</span>
+        </div>
+      </div>
+      <span class="step-arrow" aria-hidden="true">➜</span>
+      <div class="step-item" id="step-2">
+        <span class="step-num" id="step-2-num">2</span>
+        <div class="step-body">
+          <strong>右欄挑燃料／冷媒</strong>
+          <span id="step-2-desc">會自動帶出建議物料，按「＋加入配對」</span>
+        </div>
+      </div>
+      <span class="step-arrow" aria-hidden="true">➜</span>
+      <div class="step-item" id="step-3">
+        <span class="step-num" id="step-3-num">3</span>
+        <div class="step-body">
+          <strong>複製貼回清冊</strong>
+          <span id="step-3-desc">累積後一鍵複製 TSV 或匯出 CSV</span>
+        </div>
+        <button type="button" class="mini-btn mini-btn-primary" id="step-quick-copy" hidden>複製 TSV</button>
+      </div>
+      <button type="button" class="stepper-dismiss" id="stepper-dismiss" title="隱藏步驟導覽條（可按右上角「怎麼用」重新顯示）">收合</button>
+    </div>
+
+    <div class="wb-topbar">
+      <div class="wb-search-wrap">
+        <input
+          type="search"
+          id="global-search"
+          class="search-input"
+          placeholder="全表快搜：設備、原燃物料、冷媒或白話俗名（如：冰水機、R32、發電機、柴油、外購電力、乙炔、SF6）..."
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button type="button" id="global-search-clear" class="search-clear-btn" aria-label="清除搜尋" hidden>✕</button>
+      </div>
+
+      <div class="wb-ref-hints" id="wb-ref-hints" hidden></div>
+
+      <div class="scenario-strip" id="scenario-strip" aria-label="常見盤查情境">
+        <span class="scenario-label">情境：</span>
+        <button type="button" class="scenario-pill" data-scenario="cooling">❄️ 冰水機／冷媒</button>
+        <button type="button" class="scenario-pill" data-scenario="vehicle">🚗 公務車／燃料</button>
+        <button type="button" class="scenario-pill" data-scenario="gen">⚡ 發電機／柴油</button>
+        <button type="button" class="scenario-pill" data-scenario="boiler_gas">🔥 燃氣鍋爐／瓦斯</button>
+        <button type="button" class="scenario-pill" data-scenario="power">🔌 外購電力</button>
+        <button type="button" class="scenario-pill" data-scenario="fire">🧯 消防／滅火</button>
+        <button type="button" class="scenario-pill" data-scenario="gis">⚡ GIS／SF<sub>6</sub></button>
+        <button type="button" class="scenario-pill" data-scenario="septic">🚽 化糞池</button>
+        <button type="button" class="scenario-pill scenario-pill-v2" data-scenario="v2">🧪 V2 新增 20</button>
+      </div>
+    </div>
+
+    <!-- 手機版左右欄切換 -->
+    <div class="mobile-pane-switch" id="mobile-pane-switch">
+      <button type="button" class="mp-btn active" data-pane="left">① 附表七・設備 (<span id="mp-cnt-left">358</span>)</button>
+      <button type="button" class="mp-btn" data-pane="right">② 附表八・原燃物料 (<span id="mp-cnt-right">6,222</span>)</button>
+    </div>
+
+    <div class="wb-split" id="wb-split" data-mobile-pane="left">
+      <!-- 左欄：附表七 設備代碼 -->
+      <div class="pane pane-left">
+        <div class="pane-head">
+          <div class="pane-title-row">
+            <h2><span class="step-dot">1</span>附表七・設備代碼</h2>
+            <span class="pane-count" id="eq-count">358 筆</span>
+            <button type="button" class="mini-btn" id="eq-clear-sel" hidden>取消選取設備</button>
+          </div>
+          <div class="pane-filter-row">
+            <input type="search" id="eq-search" class="pane-input" placeholder="篩選設備代碼或名稱（如 0298、冰水機、鍋爐）..." autocomplete="off" />
+          </div>
+          <div class="group-chips" id="eq-group-chips" aria-label="設備族群篩選"></div>
+          <div class="link-banner link-banner-rev" id="eq-reverse-banner" hidden></div>
+        </div>
+
+        <div class="pane-scroll" id="eq-scroll">
+          <table class="data-table" aria-label="附表七設備代碼表">
+            <thead>
+              <tr>
+                <th style="width: 96px;">設備代碼</th>
+                <th>官方設備名稱（點整列聯動右側）</th>
+                <th style="width: 118px; text-align:right;">操作</th>
+              </tr>
+            </thead>
+            <tbody id="eq-tbody">
+              <tr><td colspan="3" class="empty-cell">資料載入中...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 右欄：附表八 原(燃)物料代碼 -->
+      <div class="pane pane-right">
+        <div class="pane-head">
+          <div class="pane-title-row">
+            <h2><span class="step-dot step-dot-2">2</span>附表八・原(燃)物料代碼</h2>
+            <span class="pane-count" id="mat-count">6,222 筆</span>
+            <button type="button" class="mini-btn mini-btn-primary" id="mat-export-csv">匯出 CSV</button>
+          </div>
+          <div class="pane-filter-row">
+            <input type="search" id="mat-search" class="pane-input" placeholder="篩選原燃物料、冷媒或白話（如 R32、柴油、外購電力、乙炔）..." autocomplete="off" />
+            <div class="inline-chips" id="mat-flag-chips">
+              <button type="button" class="chip-sm" data-flag="v2_new" aria-pressed="false">V2 新增</button>
+              <button type="button" class="chip-sm" data-flag="has_gwp" aria-pressed="false">有 GWP</button>
+              <button type="button" class="chip-sm" data-flag="alias_only" aria-pressed="false">別名命中</button>
+            </div>
+          </div>
+          <div class="link-banner" id="mat-link-banner" hidden></div>
+        </div>
+
+        <div class="pane-scroll" id="mat-scroll">
+          <!-- 未選設備且未搜尋時的導引畫面 -->
+          <div class="mat-welcome" id="mat-welcome" hidden>
+            <div class="mat-welcome-icon">👈</div>
+            <h3>先從左側點選一台設備，右側會自動帶出對應的燃料或冷媒</h3>
+            <p>
+              盤查填報通常是「<strong>設備（附表七）＋ 消耗／逸散物質（附表八）</strong>」成對填寫。<br/>
+              您也可以直接點擊下方 4 個常見範例體驗，或在上方搜尋框輸入關鍵字（例如 <code>R32</code>、<code>乙炔</code>、<code>SF<sub>6</sub></code>）：
+            </p>
+            <div class="welcome-cards">
+              <button type="button" class="welcome-card" data-scenario="cooling">
+                <span class="wc-icon">❄️</span>
+                <strong>冰水機（4092）</strong>
+                <span>帶出 R32 (CH<sub>2</sub>F<sub>2</sub>)、R410a、R134a 等冷媒</span>
+              </button>
+              <button type="button" class="welcome-card" data-scenario="vehicle">
+                <span class="wc-icon">🚗</span>
+                <strong>小客車（B101）</strong>
+                <span>帶出車用汽油、92/95/98 無鉛、柴油</span>
+              </button>
+              <button type="button" class="welcome-card" data-scenario="gen">
+                <span class="wc-icon">⚡</span>
+                <strong>發電機（0298）</strong>
+                <span>帶出柴油、燃料油、重油、天然氣</span>
+              </button>
+              <button type="button" class="welcome-card" data-scenario="power">
+                <span class="wc-icon">🔌</span>
+                <strong>外購電力設備（B301）</strong>
+                <span>帶出外購台電電力（GG3500）、REC 綠電</span>
+              </button>
+            </div>
+            <div class="welcome-alt">
+              <button type="button" class="btn-secondary" id="mat-browse-all-btn">不選設備，直接瀏覽全部 6,222 筆原(燃)物料</button>
+            </div>
+          </div>
+
+          <table class="data-table" id="mat-table" aria-label="附表八原燃物料代碼表">
+            <thead>
+              <tr>
+                <th style="width: 138px;">官方代碼 / 複製</th>
+                <th>官方完整名稱（100% 原文）</th>
+                <th style="width: 215px;">配對建議 / 附表十 GWP</th>
+                <th style="width: 146px; text-align:right;">加入配對 / 反查</th>
+              </tr>
+            </thead>
+            <tbody id="mat-tbody">
+              <tr><td colspan="4" class="empty-cell">資料載入中...</td></tr>
+            </tbody>
+          </table>
+          <div class="load-more-wrap" id="mat-load-more-wrap" hidden>
+            <button type="button" class="btn-secondary" id="mat-load-more-btn">載入更多原燃物料</button>
+            <span class="load-more-hint" id="mat-load-more-hint"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 分頁 2：行業與郵遞區號（輔助參考） ==================== -->
+  <section id="panel-ref" class="tab-panel ref-view" aria-labelledby="tab-btn-ref">
+    <div class="ref-notice">
+      <strong>輔助參考表（基本資料填報用）</strong>：附表四（行業代碼）與附表五（郵遞區號前 3 碼）供清冊基本資料填寫；排放源設備與燃料／冷媒配對請使用「設備 ↔ 物料配對」主分頁。
+    </div>
+    <div class="wb-split ref-split">
+      <!-- 附表四 -->
+      <div class="pane">
+        <div class="pane-head">
+          <div class="pane-title-row">
+            <h2><span class="app-badge app-badge-app4">附表四</span> 行業統計分類（第11次修正）</h2>
+            <span class="pane-count" id="app4-count">522 筆</span>
+            <button type="button" class="mini-btn" id="app4-export-csv">匯出 CSV</button>
+          </div>
+          <div class="pane-filter-row">
+            <input type="search" id="app4-search" class="pane-input" placeholder="搜尋行業代碼或名稱（如 6390、資訊服務、製造業）..." autocomplete="off" />
+          </div>
+        </div>
+        <div class="pane-scroll">
+          <table class="data-table" aria-label="附表四行業代碼表">
+            <thead>
+              <tr>
+                <th style="width: 150px;">行業代碼 / 複製</th>
+                <th>官方行業名稱（100% 原文）</th>
+                <th style="width: 64px; text-align:right;">列號</th>
+              </tr>
+            </thead>
+            <tbody id="app4-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 附表五 -->
+      <div class="pane">
+        <div class="pane-head">
+          <div class="pane-title-row">
+            <h2><span class="app-badge app-badge-app5">附表五</span> 郵遞區號前 3 碼一覽表</h2>
+            <span class="pane-count" id="app5-count">371 筆</span>
+            <button type="button" class="mini-btn" id="app5-export-csv">匯出 CSV</button>
+          </div>
+          <div class="pane-filter-row">
+            <input type="search" id="app5-search" class="pane-input" placeholder="搜尋郵遞區號、縣市或鄉鎮區（如 238、樹林、新竹市）..." autocomplete="off" />
+          </div>
+        </div>
+        <div class="pane-scroll">
+          <table class="data-table" aria-label="附表五郵遞區號表">
+            <thead>
+              <tr>
+                <th style="width: 140px;">郵遞區號 / 複製</th>
+                <th style="width: 100px;">縣市別</th>
+                <th>鄉鎮(市)區</th>
+                <th style="width: 64px; text-align:right;">列號</th>
+              </tr>
+            </thead>
+            <tbody id="app5-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 分頁 3：指南與來源依據 ==================== -->
+  <section id="panel-guide" class="tab-panel guide-view" aria-labelledby="tab-btn-guide">
+    <div class="guide-layout">
+      <aside class="guide-toc">
+        <h4>章節目錄</h4>
+        <a href="#sec-overview">1. 四大附表與全檔總覽</a>
+        <a href="#sec-v2">2. V2 修正重點（20 筆 GG）</a>
+        <a href="#sec-links">3. 設備↔物料配對建議規則</a>
+        <a href="#sec-reading">4. 白話搜尋與常見誤區</a>
+        <a href="#sec-aliases">5. 內建檢索別名清單</a>
+        <a href="#sec-citations">6. 引用格式與官方連結</a>
+      </aside>
+
+      <div class="guide-content">
+        <article class="card" id="sec-overview">
+          <h2><span class="section-num">1</span>四大核心附表與全檔 11 張附表總覽</h2>
+          <p>
+            本工具箱所有代碼、官方名稱與筆數統計皆 100% 程式化萃取自環境部《溫室氣體盤查作業相關代碼檔V2》
+            <button type="button" class="cite-tag" data-cite="C-MOENV-CODES-V2">[C-MOENV-CODES-V2]</button>
+            工作表 <code>代碼表</code>（R1 為表頭，R2–R6223 為資料列），不進行任何人工改名、合併或猜測。
+          </p>
+          <div class="core-cards-grid" id="guide-core-cards"></div>
+          <div class="callout callout-info">
+            <strong>附表十交叉關聯實測說明</strong> <button type="button" class="cite-tag" data-cite="C-MOENV-CODES-V2">[C-MOENV-CODES-V2]</button>：
+            附表十共 297 筆，其中 <strong>129 筆</strong>代碼同時存在於附表八（已直接顯示 GWP 值與原備註）；其餘 <strong>168 筆</strong>（如通用碼 <code>190239</code>「冷媒」、<code>GG1841</code> HCFC-22 及 CFCs 等）於附表十溫暖化潛勢欄均標示為「<strong>停用</strong>」，且未收錄於附表八。
+          </div>
+          <div class="table-scroll">
+            <table class="info-table">
+              <thead>
+                <tr>
+                  <th>附表</th>
+                  <th>官方名稱</th>
+                  <th>原始欄位</th>
+                  <th style="text-align:right;">官方筆數</th>
+                  <th>本工具箱收錄狀態</th>
+                </tr>
+              </thead>
+              <tbody id="guide-all-appendices"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card" id="sec-v2">
+          <h2><span class="section-num">2</span>《代碼檔 V2》修正重點清單（新增 20 筆 GG 類物質）</h2>
+          <p>
+            依據工作表 <code>表單說明</code> R3–R4 所載
+            <button type="button" class="cite-tag" data-cite="C-MOENV-CODES-V2">[C-MOENV-CODES-V2 表單說明 R3–R4]</button>，
+            V2 版本於附表八與附表十同步新增以下 <strong>20 筆</strong> <code>GG</code> 類物質（兩表清單完全一致）。點擊任一代碼即可跳回工作台檢視。
+          </p>
+          <div class="table-scroll">
+            <table class="info-table">
+              <thead>
+                <tr>
+                  <th style="width:40px;">#</th>
+                  <th style="width:92px;">官方代碼</th>
+                  <th>附表八官方原名</th>
+                  <th style="width:80px;">附表八列</th>
+                  <th style="width:80px;">附表十列</th>
+                  <th style="width:84px;">GWP</th>
+                  <th>附表十原備註</th>
+                </tr>
+              </thead>
+              <tbody id="guide-v2-tbody"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card" id="sec-links">
+          <h2><span class="section-num">3</span>設備 ↔ 原燃物料配對建議規則（非官方強制綁定）</h2>
+          <div class="callout callout-warn" id="guide-links-disclaimer"></div>
+          <div class="table-scroll">
+            <table class="info-table">
+              <thead>
+                <tr>
+                  <th style="width:120px;">設備族群</th>
+                  <th style="width:200px;">適用設備規則</th>
+                  <th style="width:220px;">首選／次要建議物料池</th>
+                  <th>實務配對說明</th>
+                </tr>
+              </thead>
+              <tbody id="guide-links-tbody"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card" id="sec-reading">
+          <h2><span class="section-num">4</span>白話搜尋與歸類閱讀指南</h2>
+          <ul>
+            <li><strong>商業編號與化學名稱差異</strong>：例如 <code>R32</code> 於附表八原名為 <code>二氟甲烷(HFC-32)，CH<sub>2</sub>F<sub>2</sub></code>（<code>GG1839</code>）；<code>R-410A</code> 原名為 <code>R410a</code>（無連字號）。（註：畫面顯示化學式採下標排版以利閱讀；複製與匯出 CSV/TSV 一律保留官方原始純文字字串。）</li>
+            <li><strong>附表八同時含「氣體／物料」、「設備／器具」與「廢棄物」</strong>：搜 <code>乙炔</code> 會出現 <code>180191</code> 乙炔、<code>280152</code> 乙炔燈、<code>290032</code> 乙炔切割機、<code>A-8001</code> 廢水處理污泥共 4 筆，請依盤查對象選用。</li>
+            <li><strong>設備代碼（附表七）與物料代碼（附表八）不可混填</strong>：如 <code>發電機</code> 在附表七為 <code>0298</code>，<code>堆高機</code> 在附表七為 <code>B118</code>、附表八為 <code>290439</code>。</li>
+            <li><strong>重複郵遞區號（附表五）</strong>：<code>300</code>（新竹市三區）與 <code>600</code>（嘉義市二區）依原表保留多列，不合併。</li>
+          </ul>
+        </article>
+
+        <article class="card" id="sec-aliases">
+          <h2><span class="section-num">5</span>內建檢索別名清單（非官方原名）</h2>
+          <p id="guide-aliases-disclaimer"></p>
+          <div class="table-scroll">
+            <table class="info-table">
+              <thead>
+                <tr>
+                  <th style="width:130px;">分類</th>
+                  <th style="width:220px;">檢索別名詞（非官方）</th>
+                  <th style="width:140px;">對應官方代碼</th>
+                  <th>說明</th>
+                </tr>
+              </thead>
+              <tbody id="guide-aliases-tbody"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card" id="sec-citations">
+          <h2><span class="section-num">6</span>權威引用格式與官方連結總表</h2>
+          <div class="tpl-grid" id="guide-cite-templates"></div>
+          <h3 style="margin-top:18px;">來源登錄清單（<code>src/data/citations.json</code>）</h3>
+          <div class="table-scroll">
+            <table class="info-table">
+              <thead>
+                <tr>
+                  <th style="width:155px;">Citation ID</th>
+                  <th>文件名稱 / 發布機關</th>
+                  <th style="width:130px;">版本 / 日期</th>
+                  <th>關鍵定位（Locator）</th>
+                  <th style="width:125px;">狀態 / 連結</th>
+                </tr>
+              </thead>
+              <tbody id="guide-citations-tbody"></tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 配對清單抽屜 -->
+  <div class="drawer-backdrop" id="tray-backdrop"></div>
+  <aside class="drawer drawer-wide" id="tray-drawer" aria-hidden="true" aria-labelledby="tray-title">
+    <div class="drawer-header">
+      <div>
+        <h3 id="tray-title">已配對清單（設備 ↔ 原燃物料）</h3>
+        <div class="drawer-sub-muted">僅暫存於本次瀏覽器記憶體，零後端留存，關閉分頁即清空</div>
+      </div>
+      <button type="button" class="icon-btn" id="tray-close">✕ 關閉</button>
+    </div>
+    <div class="tray-toolbar">
+      <button type="button" class="btn-primary" id="tray-copy-tsv">複製 TSV（貼 Excel / 清冊）</button>
+      <button type="button" class="btn-secondary" id="tray-export-csv">匯出配對 CSV</button>
+      <button type="button" class="btn-secondary" id="tray-clear-all" style="margin-left:auto;">清空</button>
+    </div>
+    <div class="drawer-body" id="tray-body"></div>
+  </aside>
+
+  <!-- 單筆詳情抽屜 -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="drawer" id="detail-drawer" aria-hidden="true" aria-labelledby="drawer-title">
+    <div class="drawer-header">
+      <div>
+        <div id="drawer-badges" class="drawer-badges"></div>
+        <h3 id="drawer-title">—</h3>
+        <div id="drawer-sub" class="drawer-sub">—</div>
+      </div>
+      <button type="button" class="icon-btn" id="drawer-close">✕ 關閉</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <!-- 使用教學彈窗 -->
+  <div class="modal-backdrop" id="help-modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="help-modal-title">
+      <div class="modal-head">
+        <h3 id="help-modal-title">❓ 3 步驟快速上手</h3>
+        <button type="button" class="icon-btn" id="help-modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <ol class="help-list">
+          <li><strong>左欄選設備（附表七）</strong>：點選左側任一設備列（可用族群按鈕或搜尋框縮小範圍），該列會亮藍代表已鎖定。</li>
+          <li><strong>右欄挑對應物質（附表八）</strong>：右側會自動帶出該設備常見的燃料／冷媒／氣體（標記「★ 首選建議」）。按下 <strong>「＋加入配對」</strong> 即可收進配對清單；若要反向查某種冷媒／燃料能配哪些設備，請按 <strong>「找設備」</strong>。</li>
+          <li><strong>複製貼回 Excel / 清冊</strong>：按右上角 <strong>「📋 配對清單」</strong>，可一鍵複製 TSV（Tab 分隔，直接貼進 Excel / ODS）或匯出 CSV。所有資料僅暫存於本次瀏覽器記憶體，關閉分頁即清空。</li>
+        </ol>
+        <div class="callout callout-info" style="margin-top:10px;">
+          <strong>補充</strong>：附表四（行業）與附表五（郵遞區號）為基本資料參考，請點頂部「行業與郵遞區號」分頁。畫面中之化學式（如 CO<sub>2</sub>、CH<sub>2</sub>F<sub>2</sub>、SF<sub>6</sub>）已做下標排版；複製與匯出時皆保留 100% 官方原始純文字。
+        </div>
+        <div style="margin-top:12px; display:flex; justify-content:flex-end; gap:8px;">
+          <button type="button" class="btn-secondary" id="help-show-stepper">顯示上方步驟導覽條</button>
+          <button type="button" class="btn-primary" id="help-ok-btn">開始使用</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 引用彈窗 -->
+  <div class="modal-backdrop" id="cite-modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="cite-modal-title">
+      <div class="modal-head">
+        <h3 id="cite-modal-title">來源詳情</h3>
+        <button type="button" class="icon-btn" id="cite-modal-close">✕</button>
+      </div>
+      <div id="cite-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">已複製到剪貼簿</div>
+
+  <script type="module" src="./assets/app.js"></script>
+</body>
+</html>

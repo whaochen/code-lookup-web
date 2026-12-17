@@ -1,0 +1,293 @@
+{
+  "citation_id": "C-MOENV-CODES-V2",
+  "sheet": "表單說明",
+  "locator": "表單說明 R1–R4",
+  "title": "代碼表V2",
+  "subtitle": "本次修正內容(修正欄位以紅色文字標示)",
+  "total_new_items": 20,
+  "app8_and_app10_identical": true,
+  "items": [
+    {
+      "seq": 1,
+      "code": "GG1889",
+      "changelog_label": "F2",
+      "raw_line": "1. GG1889-F2",
+      "app8_source_row": 5987,
+      "app8_official_name": "F2",
+      "app10_source_rows": [
+        94
+      ],
+      "app10_gwp": "0",
+      "app10_note": "非氣候法定義之溫室氣體以「0」計"
+    },
+    {
+      "seq": 2,
+      "code": "GG18E8",
+      "changelog_label": "Pentadecafluorotriethylamine ，N(C2F5)3",
+      "raw_line": "2. GG18E8-Pentadecafluorotriethylamine ，N(C2F5)3",
+      "app8_source_row": 5996,
+      "app8_official_name": "Pentadecafluorotriethylamine ，N(C2F5)3 ",
+      "app10_source_rows": [
+        154
+      ],
+      "app10_gwp": "10300",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 3,
+      "code": "GG18E9",
+      "changelog_label": "Heptacosafluorotributylamine，N(CF2CF2CF2CF3)3",
+      "raw_line": "3. GG18E9-Heptacosafluorotributylamine，N(CF2CF2CF2CF3)3",
+      "app8_source_row": 5997,
+      "app8_official_name": "Heptacosafluorotributylamine，N(CF2CF2CF2CF3)3",
+      "app10_source_rows": [
+        155
+      ],
+      "app10_gwp": "8490",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 4,
+      "code": "GG18EA",
+      "changelog_label": "Perfluorotripentylamine ，N(CF2CF2CF2CF2CF3)3",
+      "raw_line": "4. GG18EA-Perfluorotripentylamine ，N(CF2CF2CF2CF2CF3)3",
+      "app8_source_row": 5998,
+      "app8_official_name": "Perfluorotripentylamine ，N(CF2CF2CF2CF2CF3)3",
+      "app10_source_rows": [
+        156
+      ],
+      "app10_gwp": "7260",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 5,
+      "code": "GG18EB",
+      "changelog_label": "Heptafluoroisobutyronitrile，(CF3)2CFCN",
+      "raw_line": "5. GG18EB-Heptafluoroisobutyronitrile，(CF3)2CFCN",
+      "app8_source_row": 5999,
+      "app8_official_name": "Heptafluoroisobutyronitrile，(CF3)2CFCN",
+      "app10_source_rows": [
+        157
+      ],
+      "app10_gwp": "2750",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 6,
+      "code": "GG18EF",
+      "changelog_label": "Hexafluorocyclobutene ，cyc (-CF=CFCF2CF2-)",
+      "raw_line": "6. GG18EF-Hexafluorocyclobutene ，cyc (-CF=CFCF2CF2-)",
+      "app8_source_row": 6002,
+      "app8_official_name": "Hexafluorocyclobutene ，cyc (-CF=CFCF2CF2-) ",
+      "app10_source_rows": [
+        160
+      ],
+      "app10_gwp": "126",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 7,
+      "code": "GG18F0",
+      "changelog_label": "PFC-c-318 ，cyc (-CF2CF2CF2CF2-)",
+      "raw_line": "7. GG18F0-PFC-c-318 ，cyc (-CF2CF2CF2CF2-)",
+      "app8_source_row": 6003,
+      "app8_official_name": "PFC-c-318 ，cyc (-CF2CF2CF2CF2-) ",
+      "app10_source_rows": [
+        161
+      ],
+      "app10_gwp": "10200",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 8,
+      "code": "GG18F1",
+      "changelog_label": "Octafluorocyclopentene，cyc (-CF=CFCF2CF2CF2-)",
+      "raw_line": "8. GG18F1-Octafluorocyclopentene，cyc (-CF=CFCF2CF2CF2-)",
+      "app8_source_row": 6004,
+      "app8_official_name": "Octafluorocyclopentene，cyc (-CF=CFCF2CF2CF2-) ",
+      "app10_source_rows": [
+        162
+      ],
+      "app10_gwp": "78.1",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 9,
+      "code": "GG18MC",
+      "changelog_label": "Perfluorotripropylamine，N(CF2CF2CF3)3",
+      "raw_line": "9. GG18MC-Perfluorotripropylamine，N(CF2CF2CF3)3",
+      "app8_source_row": 6010,
+      "app8_official_name": "Perfluorotripropylamine，N(CF2CF2CF3)3 ",
+      "app10_source_rows": [
+        269
+      ],
+      "app10_gwp": "9030",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 10,
+      "code": "GG0001",
+      "changelog_label": "HFO-1123，CHF=CF2",
+      "raw_line": "10. GG0001-HFO-1123，CHF=CF2",
+      "app8_source_row": 6213,
+      "app8_official_name": "HFO-1123，CHF=CF2",
+      "app10_source_rows": [
+        288
+      ],
+      "app10_gwp": "0.005",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 11,
+      "code": "GG0002",
+      "changelog_label": "HFO-1336mzz(E)，(E)-CF3CH=CHCF3",
+      "raw_line": "11. GG0002-HFO-1336mzz(E)，(E)-CF3CH=CHCF3",
+      "app8_source_row": 6214,
+      "app8_official_name": "HFO-1336mzz(E)，(E)-CF3CH=CHCF3",
+      "app10_source_rows": [
+        289
+      ],
+      "app10_gwp": "17.9",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 12,
+      "code": "GG0003",
+      "changelog_label": "3,3,3-trifluoro-2-(trifluoromethyl)prop-1-ene，(CF3)2C=CH2",
+      "raw_line": "12. GG0003-3,3,3-trifluoro-2-(trifluoromethyl)prop-1-ene，(CF3)2C=CH2",
+      "app8_source_row": 6215,
+      "app8_official_name": "3,3,3-trifluoro-2-(trifluoromethyl)prop-1-ene，(CF3)2C=CH2",
+      "app10_source_rows": [
+        290
+      ],
+      "app10_gwp": "0.377",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 13,
+      "code": "GG0004",
+      "changelog_label": "1,1,2,2,3,3-hexa-fluorocyclo-pentane，cyc(-CF2CF2CF2CH2CH2-)",
+      "raw_line": "13. GG0004-1,1,2,2,3,3-hexa-fluorocyclo-pentane，cyc(-CF2CF2CF2CH2CH2-)",
+      "app8_source_row": 6216,
+      "app8_official_name": "1,1,2,2,3,3-hexa-fluorocyclo-pentane，cyc(-CF2CF2CF2CH2CH2-)",
+      "app10_source_rows": [
+        291
+      ],
+      "app10_gwp": "120",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 14,
+      "code": "GG0005",
+      "changelog_label": "1,1,2,2,3,3,4-hep-tafluorocyclo-pentane，cyc(-CF2CF2CF2CHFCH2-)",
+      "raw_line": "14. GG0005-1,1,2,2,3,3,4-hep-tafluorocyclo-pentane，cyc(-CF2CF2CF2CHFCH2-)",
+      "app8_source_row": 6217,
+      "app8_official_name": "1,1,2,2,3,3,4-hep-tafluorocyclo-pentane，cyc(-CF2CF2CF2CHFCH2-)",
+      "app10_source_rows": [
+        292
+      ],
+      "app10_gwp": "231",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 15,
+      "code": "GG0006",
+      "changelog_label": "1,3,3,4,4,5,5-heptafluoro-cyclopentene，cyc(-CF2CF2CF2CF=CH-)",
+      "raw_line": "15. GG0006-1,3,3,4,4,5,5-heptafluoro-cyclopentene，cyc(-CF2CF2CF2CF=CH-)",
+      "app8_source_row": 6218,
+      "app8_official_name": "1,3,3,4,4,5,5-heptafluoro-cyclopentene，cyc(-CF2CF2CF2CF=CH-)",
+      "app10_source_rows": [
+        293
+      ],
+      "app10_gwp": "45.1",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 16,
+      "code": "GG0007",
+      "changelog_label": "(4s,5s)-1,1,2,2,3,3,4,5-octafluoro-cyclopentane，trans-cyc(-CF2CF2CF2CHFCHF-)",
+      "raw_line": "16. GG0007-(4s,5s)-1,1,2,2,3,3,4,5-octafluoro-cyclopentane，trans-cyc(-CF2CF2CF2CHFCHF-)",
+      "app8_source_row": 6219,
+      "app8_official_name": "(4s,5s)-1,1,2,2,3,3,4,5-octafluoro-cyclopentane，trans-cyc(-CF2CF2CF2CHFCHF-)",
+      "app10_source_rows": [
+        294
+      ],
+      "app10_gwp": "258",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 17,
+      "code": "GG0008",
+      "changelog_label": "HFO-1438ezy(E)，(E)-(CF3)2CFCH=CHF",
+      "raw_line": "17. GG0008-HFO-1438ezy(E)，(E)-(CF3)2CFCH=CHF",
+      "app8_source_row": 6220,
+      "app8_official_name": "HFO-1438ezy(E)，(E)-(CF3)2CFCH=CHF",
+      "app10_source_rows": [
+        295
+      ],
+      "app10_gwp": "8.22",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 18,
+      "code": "GG0009",
+      "changelog_label": "HFO-1447fz，CF3(CF2)2CH=CH2",
+      "raw_line": "18. GG0009-HFO-1447fz，CF3(CF2)2CH=CH2",
+      "app8_source_row": 6221,
+      "app8_official_name": "HFO-1447fz，CF3(CF2)2CH=CH2",
+      "app10_source_rows": [
+        296
+      ],
+      "app10_gwp": "0.235",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 19,
+      "code": "GG0010",
+      "changelog_label": "1,3,3,4,4-penta-fluorocyclo-butene，cyc (-CH=CFCF2CF2-)",
+      "raw_line": "19. GG0010-1,3,3,4,4-penta-fluorocyclo-butene，cyc (-CH=CFCF2CF2-)",
+      "app8_source_row": 6222,
+      "app8_official_name": "1,3,3,4,4-penta-fluorocyclo-butene，cyc (-CH=CFCF2CF2-)",
+      "app10_source_rows": [
+        297
+      ],
+      "app10_gwp": "92.4",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    },
+    {
+      "seq": 20,
+      "code": "GG0011",
+      "changelog_label": "3,3,4,4-tetra-fluorocyclo-butene，cyc (-CH=CHCF2CF2-)",
+      "raw_line": "20. GG0011-3,3,4,4-tetra-fluorocyclo-butene，cyc (-CH=CHCF2CF2-)",
+      "app8_source_row": 6223,
+      "app8_official_name": "3,3,4,4-tetra-fluorocyclo-butene，cyc (-CH=CHCF2CF2-)",
+      "app10_source_rows": [
+        298
+      ],
+      "app10_gwp": "25.6",
+      "app10_note": "非屬本部訂定之溫室氣體排放係數附表四、溫暖化潛勢(GWP)，故引用IPCC最新版次評估報告之GWP"
+    }
+  ],
+  "raw_rows": [
+    {
+      "source_row": 1,
+      "col_a": "代碼表V2",
+      "col_b": ""
+    },
+    {
+      "source_row": 2,
+      "col_a": "本次修正內容(修正欄位以紅色文字標示)",
+      "col_b": ""
+    },
+    {
+      "source_row": 3,
+      "col_a": "附表八、原(燃)物料代碼表",
+      "col_b": "新增\n1. GG1889-F2\n2. GG18E8-Pentadecafluorotriethylamine ，N(C2F5)3 \n3. GG18E9-Heptacosafluorotributylamine，N(CF2CF2CF2CF3)3\n4. GG18EA-Perfluorotripentylamine ，N(CF2CF2CF2CF2CF3)3\n5. GG18EB-Heptafluoroisobutyronitrile，(CF3)2CFCN\n6. GG18EF-Hexafluorocyclobutene ，cyc (-CF=CFCF2CF2-) \n7. GG18F0-PFC-c-318 ，cyc (-CF2CF2CF2CF2-) \n8. GG18F1-Octafluorocyclopentene，cyc (-CF=CFCF2CF2CF2-)\n9. GG18MC-Perfluorotripropylamine，N(CF2CF2CF3)3 \n10. GG0001-HFO-1123，CHF=CF2\n11. GG0002-HFO-1336mzz(E)，(E)-CF3CH=CHCF3\n12. GG0003-3,3,3-trifluoro-2-(trifluoromethyl)prop-1-ene，(CF3)2C=CH2\n13. GG0004-1,1,2,2,3,3-hexa-fluorocyclo-pentane，cyc(-CF2CF2CF2CH2CH2-)\n14. GG0005-1,1,2,2,3,3,4-hep-tafluorocyclo-pentane，cyc(-CF2CF2CF2CHFCH2-)\n15. GG0006-1,3,3,4,4,5,5-heptafluoro-cyclopentene，cyc(-CF2CF2CF2CF=CH-)\n16. GG0007-(4s,5s)-1,1,2,2,3,3,4,5-octafluoro-cyclopentane，trans-cyc(-CF2CF2CF2CHFCHF-)\n17. GG0008-HFO-1438ezy(E)，(E)-(CF3)2CFCH=CHF\n18. GG0009-HFO-1447fz，CF3(CF2)2CH=CH2\n19. GG0010-1,3,3,4,4-penta-fluorocyclo-butene，cyc (-CH=CFCF2CF2-)\n20. GG0011-3,3,4,4-tetra-fluorocyclo-butene，cyc (-CH=CHCF2CF2-)"
+    },
+    {
+      "source_row": 4,
+      "col_a": "附表十、溫暖化潛勢(GWP)",
+      "col_b": "新增\n1. GG1889-F2\n2. GG18E8-Pentadecafluorotriethylamine ，N(C2F5)3 \n3. GG18E9-Heptacosafluorotributylamine，N(CF2CF2CF2CF3)3\n4. GG18EA-Perfluorotripentylamine ，N(CF2CF2CF2CF2CF3)3\n5. GG18EB-Heptafluoroisobutyronitrile，(CF3)2CFCN\n6. GG18EF-Hexafluorocyclobutene ，cyc (-CF=CFCF2CF2-) \n7. GG18F0-PFC-c-318 ，cyc (-CF2CF2CF2CF2-) \n8. GG18F1-Octafluorocyclopentene，cyc (-CF=CFCF2CF2CF2-)\n9. GG18MC-Perfluorotripropylamine，N(CF2CF2CF3)3 \n10. GG0001-HFO-1123，CHF=CF2\n11. GG0002-HFO-1336mzz(E)，(E)-CF3CH=CHCF3\n12. GG0003-3,3,3-trifluoro-2-(trifluoromethyl)prop-1-ene，(CF3)2C=CH2\n13. GG0004-1,1,2,2,3,3-hexa-fluorocyclo-pentane，cyc(-CF2CF2CF2CH2CH2-)\n14. GG0005-1,1,2,2,3,3,4-hep-tafluorocyclo-pentane，cyc(-CF2CF2CF2CHFCH2-)\n15. GG0006-1,3,3,4,4,5,5-heptafluoro-cyclopentene，cyc(-CF2CF2CF2CF=CH-)\n16. GG0007-(4s,5s)-1,1,2,2,3,3,4,5-octafluoro-cyclopentane，trans-cyc(-CF2CF2CF2CHFCHF-)\n17. GG0008-HFO-1438ezy(E)，(E)-(CF3)2CFCH=CHF\n18. GG0009-HFO-1447fz，CF3(CF2)2CH=CH2\n19. GG0010-1,3,3,4,4-penta-fluorocyclo-butene，cyc (-CH=CFCF2CF2-)\n20. GG0011-3,3,4,4-tetra-fluorocyclo-butene，cyc (-CH=CHCF2CF2-)"
+    }
+  ]
+}
